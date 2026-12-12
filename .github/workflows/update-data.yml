@@ -75,6 +75,9 @@ jobs:
       - name: Test bill details
         run: node scripts/testBillDetails.js
 
+      - name: Test KR supporter associations
+        run: node scripts/testSupporterAssociations.js
+
       - name: Fetch KR supporter associations
         run: node scripts/fetchKRSupporterAssociations.js
 

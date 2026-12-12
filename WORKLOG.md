@@ -238,3 +238,10 @@ RepView의 시각적이고 빠른 탐색 경험은 유지하면서, 단순 활�
 - Preserved existing enrichment fields when the current House roster is refreshed, so a later source outage cannot reset valid statistics to empty defaults.
 - Rejected incomplete GovTrack vote snapshots instead of writing partial vote evidence that fails the downstream audit.
 - Kept real schema and programming errors fatal; only temporary source incompleteness uses the last committed snapshot.
+
+# 2026-12-12 — KR supporter-association update recovery
+
+- Diagnosed repeated `Update Assembly Data` failures at `Audit data quality`: the NEC removed the list's `pop_intro` links, causing the scraper to overwrite 298 associations with zero records.
+- Parse both plain-text and linked names, optional list phone numbers, homepages, and disabled donation links. Use current official donation/search pages as sources when detail pages are no longer published.
+- Validate coverage, member identity, and duplicate sources before an atomic write. Keep a validated previous snapshot and its date on source outages or incomplete responses; invalid backups and programming errors still fail.
+- Share supporter validation with the final audit and add regression tests to the workflow. Live collection matched 298 of 299 current members.

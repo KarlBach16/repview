@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { gunzipSync } from "node:zlib";
 import { getBillLeadCodes } from "./lib/deriveRepresentativeMetrics.js";
+import { supporterAssociationIssues } from "./lib/supporterAssociations.js";
 
 const ALLOWED_CHOICES = new Set(["찬성", "반대", "기권", "불참"]);
 const REQUIRED_VOTE_FIELDS = ["monaCode", "party", "billId", "billNo", "title", "voteDate", "choice"];
@@ -309,22 +310,7 @@ function main() {
     fail("Invalid vote similarity metadata");
   }
   const supporterRows = Object.entries(supporterAssociations?.members || {});
-  if (supporterRows.length < members.length - 5) fail(`Supporter association coverage too low: ${supporterRows.length}`);
-  const supporterSources = new Map();
-  for (const [code, supporter] of supporterRows) {
-    if (!memberCodes.has(code) || !supporter?.associationName || !/^https:\/\/www\.give\.go\.kr\//.test(supporter?.sourceUrl || "")) {
-      fail(`Invalid supporter association: ${code}`);
-    }
-    const sourceUrl = String(supporter?.sourceUrl || "").trim();
-    if (sourceUrl && supporterSources.has(sourceUrl)) {
-      fail(`Supporter association source reused by ${supporterSources.get(sourceUrl)} and ${code}: ${sourceUrl}`);
-    }
-    if (sourceUrl) supporterSources.set(sourceUrl, code);
-    const supporterName = String(supporter?.associationName || "")
-      .replace(/^국회의원/, "").replace(/후원회$/, "").replace(/[\s·]/g, "");
-    const memberName = String(memberByCode.get(code)?.name || "").replace(/[\s·]/g, "");
-    if (supporterName !== memberName) fail(`Supporter association name mismatch for ${code}: ${supporterName}/${memberName}`);
-  }
+  for (const issue of supporterAssociationIssues(supporterAssociations, members)) fail(issue);
   for (const role of executiveRoles) {
     const code = String(role?.monaCode || "").trim();
     if (!memberCodes.has(code) || String(memberByCode.get(code)?.name || "") !== String(role?.name || "")) {

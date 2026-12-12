@@ -36,6 +36,13 @@ Updated data files:
 - `data/raw/votes_raw.json.gz`
 - `data/app/representatives.json`
 
+The KR supporter-association updater supports the NEC's plain-text list and older
+detail links. It validates coverage and member identity before replacing the file.
+If the source is unavailable or incomplete, a valid existing snapshot is retained
+with its original `dataAsOf` date and a workflow warning. Missing or invalid backup
+data still fails the update. Run `node scripts/testSupporterAssociations.js` to
+check these cases.
+
 The US House workflow at `.github/workflows/update-us-house.yml` also refreshes
 `data/us/collaboration_networks.json` from GovInfo's BILLSTATUS bulk data and
 `data/us/vote_similarity.json` from Voteview's House roll-call bulk data.
