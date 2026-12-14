@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-13",
+  "dataAsOf": "2026-12-14",
   "source": "National Election Commission Political Fund Center",
   "members": {
     "T2T8225E": {
@@ -379,8 +379,8 @@
       "phone": "",
       "address": "",
       "homepage": "",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=14007",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=14007"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EA%B9%80%EC%84%9D%EA%B8%B0%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "JNL7001A": {
       "associationName": "국회의원김선교후원회",
@@ -599,8 +599,8 @@
       "phone": "063-232-7733",
       "address": "",
       "homepage": "",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=23191",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=23191"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EA%B9%80%EC%9C%A4%EB%8D%95%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "L5P27909": {
       "associationName": "국회의원김은혜후원회",
