@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-14",
+  "dataAsOf": "2026-12-15",
   "source": "National Election Commission Political Fund Center",
   "members": {
     "T2T8225E": {
@@ -579,8 +579,8 @@
       "phone": "",
       "address": "",
       "homepage": "",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=27799",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=27799"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EA%B9%80%EC%9C%84%EC%83%81%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "5N65159P": {
       "associationName": "국회의원김윤후원회",
@@ -899,8 +899,8 @@
       "phone": "",
       "address": "",
       "homepage": "",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=23244",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=23244"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EB%AC%B8%EC%A0%95%EB%B3%B5%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "4U29186R": {
       "associationName": "국회의원문진석후원회",
@@ -1579,8 +1579,8 @@
       "phone": "",
       "address": "",
       "homepage": "",
-      "donationUrl": "",
-      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EC%95%88%EC%83%81%ED%9B%88%ED%9B%84%EC%9B%90%ED%9A%8C"
+      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=27724",
+      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=27724"
     },
     "YOG1280B": {
       "associationName": "국회의원안철수후원회",
