@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-15",
+  "dataAsOf": "2026-12-17",
   "source": "National Election Commission Political Fund Center",
   "members": {
     "T2T8225E": {
@@ -829,8 +829,8 @@
       "phone": "",
       "address": "",
       "homepage": "",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=27749",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=27749"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EB%82%98%EA%B2%BD%EC%9B%90%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "04T3751T": {
       "associationName": "국회의원남인순후원회",
@@ -1249,8 +1249,8 @@
       "phone": "",
       "address": "",
       "homepage": "http://blog.naver.com/trustbhj",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=23261",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=23261"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EB%B0%B0%ED%98%84%EC%A7%84%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "YN160848": {
       "associationName": "국회의원백선희후원회",
@@ -1481,16 +1481,6 @@
       "homepage": "",
       "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=22066",
       "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=22066"
-    },
-    "PAO22428": {
-      "associationName": "국회의원송영길후원회",
-      "party": "더불어민주당",
-      "region": "인천광역시 연수구",
-      "phone": "",
-      "address": "",
-      "homepage": "",
-      "donationUrl": "",
-      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EC%86%A1%EC%98%81%EA%B8%B8%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "3249208I": {
       "associationName": "국회의원송옥주후원회",
@@ -2139,8 +2129,8 @@
       "phone": "",
       "address": "",
       "homepage": "",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=1965",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=1965"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EC%9D%B4%EC%A2%85%EB%B0%B0%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "NLS46526": {
       "associationName": "국회의원이종욱후원회",
@@ -2869,8 +2859,8 @@
       "phone": "",
       "address": "",
       "homepage": "http://www.hanjeoungae.com",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=1653",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=1653"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%ED%95%9C%EC%A0%95%EC%95%A0%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "BCQ55105": {
       "associationName": "국회의원한준호후원회",
