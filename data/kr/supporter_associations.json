@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-17",
+  "dataAsOf": "2026-12-18",
   "source": "National Election Commission Political Fund Center",
   "members": {
     "T2T8225E": {
@@ -999,8 +999,8 @@
       "phone": "",
       "address": "",
       "homepage": "http://blog.naver.com/gimpo_park",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=23250",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=23250"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EB%B0%95%EC%83%81%ED%98%81%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "VZA76236": {
       "associationName": "국회의원박선원후원회",
@@ -1481,6 +1481,16 @@
       "homepage": "",
       "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=22066",
       "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=22066"
+    },
+    "PAO22428": {
+      "associationName": "국회의원송영길후원회",
+      "party": "더불어민주당",
+      "region": "인천광역시 연수구",
+      "phone": "",
+      "address": "",
+      "homepage": "",
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EC%86%A1%EC%98%81%EA%B8%B8%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "3249208I": {
       "associationName": "국회의원송옥주후원회",
@@ -2609,8 +2619,8 @@
       "phone": "",
       "address": "",
       "homepage": "http://www.greensh.net",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=416",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=416"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EC%A1%B0%EC%A0%95%EC%8B%9D%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "WJL30106": {
       "associationName": "국회의원조정훈후원회",
