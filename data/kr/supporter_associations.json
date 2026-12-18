@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-18",
+  "dataAsOf": "2026-12-19",
   "source": "National Election Commission Political Fund Center",
   "members": {
     "T2T8225E": {
@@ -1629,8 +1629,8 @@
       "phone": "",
       "address": "",
       "homepage": "",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=14042",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=14042"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EC%96%B4%EA%B8%B0%EA%B5%AC%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "8348421R": {
       "associationName": "국회의원엄태영후원회",
