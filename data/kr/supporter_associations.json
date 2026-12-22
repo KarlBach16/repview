@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-22",
+  "dataAsOf": "2026-12-23",
   "source": "National Election Commission Political Fund Center",
   "members": {
     "T2T8225E": {
@@ -9,8 +9,8 @@
       "phone": "",
       "address": "",
       "homepage": "",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=27765",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=27765"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EA%B0%95%EA%B2%BD%EC%88%99%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "L2I9861C": {
       "associationName": "국회의원강대식후원회",
@@ -683,14 +683,14 @@
       "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=14037"
     },
     "N378078V": {
-      "associationName": "국회의원김종양후원회",
+      "associationName": "국회의원 김종양후원회",
       "party": "국민의힘",
       "region": "경상남도 창원시의창구",
-      "phone": "",
+      "phone": "055-288-5688",
       "address": "",
       "homepage": "",
       "donationUrl": "",
-      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EA%B9%80%EC%A2%85%EC%96%91%ED%9B%84%EC%9B%90%ED%9A%8C"
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90+%EA%B9%80%EC%A2%85%EC%96%91%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "YM42715P": {
       "associationName": "국회의원김준혁후원회",
@@ -1339,8 +1339,8 @@
       "phone": "",
       "address": "",
       "homepage": "http://blog.naver.com/bumsoo917",
-      "donationUrl": "https://www.give.go.kr/portal/give.do?supportNo=23150",
-      "sourceUrl": "https://www.give.go.kr/portal/give.do?supportNo=23150"
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EC%84%9C%EB%B2%94%EC%88%98%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "FOK3459D": {
       "associationName": "국회의원서삼석후원회",
@@ -2831,6 +2831,16 @@
       "homepage": "",
       "donationUrl": "",
       "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%ED%95%9C%EA%B8%B0%ED%98%B8%ED%9B%84%EC%9B%90%ED%9A%8C"
+    },
+    "5DC8083A": {
+      "associationName": "국회의원한동훈후원회",
+      "party": "무소속",
+      "region": "부산광역시 북구",
+      "phone": "",
+      "address": "",
+      "homepage": "",
+      "donationUrl": "",
+      "sourceUrl": "https://www.give.go.kr/portal/supporter/supporterSearch/list.do?menuNo=200025&search=Y&gubCd=GUB101&supNm=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%ED%95%9C%EB%8F%99%ED%9B%88%ED%9B%84%EC%9B%90%ED%9A%8C"
     },
     "8JG4358H": {
       "associationName": "국회의원한민수후원회",

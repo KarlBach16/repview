@@ -686,8 +686,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 93,
+    "billsProposed": 94,
     "recentBills": [
+      {
+        "billId": "PRC_E72AE76F1BA644E19E1F04BEC31D29",
+        "title": "도시 및 주거환경정비법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_I2Q6R0P7O3O0M0N9U2V0U5U9S8R0S7",
         "title": "국가보훈 기본법 일부개정법률안",
@@ -740,12 +746,6 @@
         "billId": "PRC_F2F6D0E7Z0Y7Z0X9X5V1X3E3F5D0B2",
         "title": "국민건강보험법 일부개정법률안",
         "proposalDate": "2026-07-16",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_R2S6Q0P6P1N7O0K8K5J2H1I7G8H7P4",
-        "title": "민법 일부개정법률안",
-        "proposalDate": "2026-06-26",
         "billStatus": ""
       }
     ],
@@ -867,15 +867,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 93,
-      "inProgress": 68,
+      "leadSponsoredTotal": 94,
+      "inProgress": 69,
       "completed": 25,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 0,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 68,
+        "심사 중": 69,
         "대안반영폐기": 20,
         "철회": 1,
         "수정가결": 3,
@@ -888,6 +888,22 @@
       },
       "recentBills": [
         {
+          "billId": "PRC_E72AE76F1BA644E19E1F04BEC31D29",
+          "title": "도시 및 주거환경정비법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "국민의힘": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E72AE76F1BA644E19E1F04BEC31D29&ageFrom=22&ageTo=22"
+        },
+        {
           "billId": "PRC_I2Q6R0P7O3O0M0N9U2V0U5U9S8R0S7",
           "title": "국가보훈 기본법 일부개정법률안",
           "proposalDate": "2026-12-21",
@@ -895,7 +911,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "정무위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "국민의힘": 9
@@ -911,7 +927,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "국토교통위원회",
           "coSponsorCount": 10,
           "coSponsorParties": {
             "국민의힘": 10
@@ -927,7 +943,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "국토교통위원회",
           "coSponsorCount": 10,
           "coSponsorParties": {
             "국민의힘": 10
@@ -1030,22 +1046,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F2F6D0E7Z0Y7Z0X9X5V1X3E3F5D0B2&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_R2S6Q0P6P1N7O0K8K5J2H1I7G8H7P4",
-          "title": "민법 일부개정법률안",
-          "proposalDate": "2026-06-26",
-          "ageDays": 179,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "법제사법위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "국민의힘": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_R2S6Q0P6P1N7O0K8K5J2H1I7G8H7P4&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -5061,8 +5061,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 33,
+    "billsProposed": 34,
     "recentBills": [
+      {
+        "billId": "PRC_147DDC6916244EB2AD26F42CD2A69C",
+        "title": "축산법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_731D3B754986428FA922EEF2C07407",
         "title": "해양과학조사법 일부개정법률안",
@@ -5115,12 +5121,6 @@
         "billId": "PRC_O2O6N0O1V2W0U1V6T5R8S5A2A8Z3Z1",
         "title": "응급의료에 관한 법률 일부개정법률안",
         "proposalDate": "2026-06-11",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_P2Q5F0F7E2F4D1D0C3K7K1I0J6I6I9",
-        "title": "응급의료에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-03-05",
         "billStatus": ""
       }
     ],
@@ -5368,15 +5368,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 33,
-      "inProgress": 23,
+      "leadSponsoredTotal": 34,
+      "inProgress": 24,
       "completed": 10,
       "returned": 0,
       "unknown": 0,
-      "crossPartyCount": 3,
+      "crossPartyCount": 4,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 23,
+        "심사 중": 24,
         "대안반영폐기": 8,
         "수정가결": 1,
         "철회": 1
@@ -5387,6 +5387,23 @@
         "completionRate": 34.6
       },
       "recentBills": [
+        {
+          "billId": "PRC_147DDC6916244EB2AD26F42CD2A69C",
+          "title": "축산법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 12,
+          "coSponsorParties": {
+            "더불어민주당": 8,
+            "국민의힘": 4
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_147DDC6916244EB2AD26F42CD2A69C&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_731D3B754986428FA922EEF2C07407",
           "title": "해양과학조사법 일부개정법률안",
@@ -5531,22 +5548,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2O6N0O1V2W0U1V6T5R8S5A2A8Z3Z1&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_P2Q5F0F7E2F4D1D0C3K7K1I0J6I6I9",
-          "title": "응급의료에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-03-05",
-          "ageDays": 292,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "보건복지위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "국민의힘": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_P2Q5F0F7E2F4D1D0C3K7K1I0J6I6I9&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -12641,8 +12642,20 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 52,
+    "billsProposed": 54,
     "recentBills": [
+      {
+        "billId": "PRC_C5C3540808FA48A18EB07BD8B8923C",
+        "title": "사회복지사업법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_C6A95614712E41ACA5A9F05B607E39",
+        "title": "자살예방 및 생명존중문화 조성을 위한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_B79638D2F7C14AC488C8AB6AC5B13F",
         "title": "자살예방 및 생명존중문화 조성을 위한 법률 일부개정법률안",
@@ -12690,18 +12703,6 @@
         "title": "성균관·향교·서원전통문화의 계승·발전 및 지원에 관한 법률 일부개정법률안",
         "proposalDate": "2026-03-25",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_V2T6T0S2T2A0B1Z7A0Y9X4X5F2G7E4",
-        "title": "국민건강보험법 일부개정법률안",
-        "proposalDate": "2026-03-13",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_O2C5J0H9H1H0P1O0M1N9M3G4G6M5N6",
-        "title": "인천광역시 서구 명칭 변경에 관한 법률안",
-        "proposalDate": "2026-02-24",
-        "billStatus": "원안가결"
       }
     ],
     "partyComparison": {
@@ -12738,15 +12739,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 52,
-      "inProgress": 39,
+      "leadSponsoredTotal": 54,
+      "inProgress": 41,
       "completed": 13,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 20,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 39,
+        "심사 중": 41,
         "대안반영폐기": 10,
         "원안가결": 1,
         "수정가결": 1,
@@ -12759,6 +12760,38 @@
       },
       "recentBills": [
         {
+          "billId": "PRC_C5C3540808FA48A18EB07BD8B8923C",
+          "title": "사회복지사업법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C5C3540808FA48A18EB07BD8B8923C&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_C6A95614712E41ACA5A9F05B607E39",
+          "title": "자살예방 및 생명존중문화 조성을 위한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C6A95614712E41ACA5A9F05B607E39&ageFrom=22&ageTo=22"
+        },
+        {
           "billId": "PRC_B79638D2F7C14AC488C8AB6AC5B13F",
           "title": "자살예방 및 생명존중문화 조성을 위한 법률 일부개정법률안",
           "proposalDate": "2026-12-21",
@@ -12766,7 +12799,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "보건복지위원회",
           "coSponsorCount": 10,
           "coSponsorParties": {
             "더불어민주당": 10
@@ -12889,40 +12922,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_H2I6G0H2F1F2E1M5M1L7L3K6K2J4E9&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_V2T6T0S2T2A0B1Z7A0Y9X4X5F2G7E4",
-          "title": "국민건강보험법 일부개정법률안",
-          "proposalDate": "2026-03-13",
-          "ageDays": 284,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "보건복지위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 8
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2T6T0S2T2A0B1Z7A0Y9X4X5F2G7E4&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_O2C5J0H9H1H0P1O0M1N9M3G4G6M5N6",
-          "title": "인천광역시 서구 명칭 변경에 관한 법률안",
-          "proposalDate": "2026-02-24",
-          "ageDays": 301,
-          "status": "원안가결",
-          "statusCategory": "passed",
-          "completed": true,
-          "committee": "행정안전위원회",
-          "coSponsorCount": 13,
-          "coSponsorParties": {
-            "더불어민주당": 9,
-            "국민의힘": 2,
-            "무소속": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2C5J0H9H1H0P1O0M1N9M3G4G6M5N6&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -15689,8 +15688,50 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 94,
+    "billsProposed": 101,
     "recentBills": [
+      {
+        "billId": "PRC_D17280639024448D951AD3E9D0C5FF",
+        "title": "자본시장과 금융투자업에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_5A640F25318947EBA62B6C3A85D8F4",
+        "title": "감정평가 및 감정평가사에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_F105DA48C1514E448581B278F0572F",
+        "title": "공인중개사법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_9B951C8F961244DBA5AA4954B6A26F",
+        "title": "국유재산특례제한법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_AB8A80FE25BB45F5B399AA3473E1AE",
+        "title": "도로교통법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_7B33D8F11986486FA77A9F68F799CC",
+        "title": "아동·청소년의 성보호에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_291E841FB6FA4F96B5EB5444046659",
+        "title": "공동주택관리법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_C68520CBC8F64976872DB5E0B2C6AF",
         "title": "양성평등기본법 일부개정법률안",
@@ -15707,48 +15748,6 @@
         "billId": "PRC_H2F6G0E8M0N5L1M1K1L4J4F3F6E1E4",
         "title": "자본시장과 금융투자업에 관한 법률 일부개정법률안",
         "proposalDate": "2026-11-27",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_I2J6H0I8H0F5F1B1C1A4B0Z7Z4Y3G6",
-        "title": "자본시장과 금융투자업에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-11-26",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_R2P6Y0Y8W0X5W1W1U1V3D2B7C6A1B8",
-        "title": "자본시장과 금융투자업에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-11-25",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_I2G6G0F8F0E5E1M1L1L5J2K3I7J3F7",
-        "title": "상법 일부개정법률안",
-        "proposalDate": "2026-11-25",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_983BBF1C8AF94459A4019BE8113224",
-        "title": "도시 및 주거환경정비법 일부개정법률안",
-        "proposalDate": "2026-11-24",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_9C583C9283954A41A09E1D4C5D13D4",
-        "title": "공동주택관리법 일부개정법률안",
-        "proposalDate": "2026-11-13",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_B3069E49DC6F415683327E17AFD79A",
-        "title": "건설산업기본법 일부개정법률안",
-        "proposalDate": "2026-11-12",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_6518A8B797AB4F7CAAFEE2896B206D",
-        "title": "건설산업기본법 일부개정법률안",
-        "proposalDate": "2026-10-23",
         "billStatus": ""
       }
     ],
@@ -15828,15 +15827,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 94,
-      "inProgress": 77,
+      "leadSponsoredTotal": 101,
+      "inProgress": 84,
       "completed": 17,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 47,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 77,
+        "심사 중": 84,
         "철회": 3,
         "대안반영폐기": 13,
         "수정가결": 1
@@ -15847,6 +15846,118 @@
         "completionRate": 24.6
       },
       "recentBills": [
+        {
+          "billId": "PRC_D17280639024448D951AD3E9D0C5FF",
+          "title": "자본시장과 금융투자업에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 12,
+          "coSponsorParties": {
+            "더불어민주당": 12
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D17280639024448D951AD3E9D0C5FF&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_5A640F25318947EBA62B6C3A85D8F4",
+          "title": "감정평가 및 감정평가사에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A640F25318947EBA62B6C3A85D8F4&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_F105DA48C1514E448581B278F0572F",
+          "title": "공인중개사법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 14,
+          "coSponsorParties": {
+            "더불어민주당": 14
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F105DA48C1514E448581B278F0572F&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_9B951C8F961244DBA5AA4954B6A26F",
+          "title": "국유재산특례제한법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_9B951C8F961244DBA5AA4954B6A26F&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_AB8A80FE25BB45F5B399AA3473E1AE",
+          "title": "도로교통법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_AB8A80FE25BB45F5B399AA3473E1AE&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_7B33D8F11986486FA77A9F68F799CC",
+          "title": "아동·청소년의 성보호에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 13,
+          "coSponsorParties": {
+            "더불어민주당": 13
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_7B33D8F11986486FA77A9F68F799CC&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_291E841FB6FA4F96B5EB5444046659",
+          "title": "공동주택관리법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 13,
+          "coSponsorParties": {
+            "더불어민주당": 13
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_291E841FB6FA4F96B5EB5444046659&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_C68520CBC8F64976872DB5E0B2C6AF",
           "title": "양성평등기본법 일부개정법률안",
@@ -15895,121 +16006,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_H2F6G0E8M0N5L1M1K1L4J4F3F6E1E4&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_I2J6H0I8H0F5F1B1C1A4B0Z7Z4Y3G6",
-          "title": "자본시장과 금융투자업에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-11-26",
-          "ageDays": 26,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "정무위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "조국혁신당": 8,
-            "사회민주당": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_I2J6H0I8H0F5F1B1C1A4B0Z7Z4Y3G6&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_R2P6Y0Y8W0X5W1W1U1V3D2B7C6A1B8",
-          "title": "자본시장과 금융투자업에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-11-25",
-          "ageDays": 27,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "정무위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "조국혁신당": 8,
-            "사회민주당": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_R2P6Y0Y8W0X5W1W1U1V3D2B7C6A1B8&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_I2G6G0F8F0E5E1M1L1L5J2K3I7J3F7",
-          "title": "상법 일부개정법률안",
-          "proposalDate": "2026-11-25",
-          "ageDays": 27,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "법제사법위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "조국혁신당": 8,
-            "사회민주당": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_I2G6G0F8F0E5E1M1L1L5J2K3I7J3F7&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_983BBF1C8AF94459A4019BE8113224",
-          "title": "도시 및 주거환경정비법 일부개정법률안",
-          "proposalDate": "2026-11-24",
-          "ageDays": 28,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "국토교통위원회",
-          "coSponsorCount": 12,
-          "coSponsorParties": {
-            "더불어민주당": 12
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_983BBF1C8AF94459A4019BE8113224&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_9C583C9283954A41A09E1D4C5D13D4",
-          "title": "공동주택관리법 일부개정법률안",
-          "proposalDate": "2026-11-13",
-          "ageDays": 39,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "국토교통위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_9C583C9283954A41A09E1D4C5D13D4&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_B3069E49DC6F415683327E17AFD79A",
-          "title": "건설산업기본법 일부개정법률안",
-          "proposalDate": "2026-11-12",
-          "ageDays": 40,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "국토교통위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "더불어민주당": 10
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B3069E49DC6F415683327E17AFD79A&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_6518A8B797AB4F7CAAFEE2896B206D",
-          "title": "건설산업기본법 일부개정법률안",
-          "proposalDate": "2026-10-23",
-          "ageDays": 60,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "국토교통위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "더불어민주당": 10
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_6518A8B797AB4F7CAAFEE2896B206D&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -18027,7 +18023,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "산업통상자원중소벤처기업위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "국민의힘": 9
@@ -18043,7 +18039,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "성평등가족위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "국민의힘": 9
@@ -18059,7 +18055,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "재정경제기획위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "국민의힘": 9
@@ -18075,7 +18071,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "국회운영위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "국민의힘": 9
@@ -18091,7 +18087,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "행정안전위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "국민의힘": 9
@@ -21872,7 +21868,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "법제사법위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "더불어민주당": 8,
@@ -22268,8 +22264,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 49,
+    "billsProposed": 50,
     "recentBills": [
+      {
+        "billId": "PRC_F06A695187CB42F98D42B61FEA3296",
+        "title": "군용항공기 운용 등에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_601B978AB1824539BBDCD4AC2051AC",
         "title": "병역법 일부개정법률안",
@@ -22323,12 +22325,6 @@
         "title": "군사기밀 보호법 일부개정법률안",
         "proposalDate": "2026-10-28",
         "billStatus": "원안가결"
-      },
-      {
-        "billId": "PRC_EB425027096844B0B99AF0FE3A60EF",
-        "title": "군인보수법 일부개정법률안",
-        "proposalDate": "2026-10-28",
-        "billStatus": "대안반영폐기"
       }
     ],
     "partyComparison": {
@@ -22343,15 +22339,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 49,
-      "inProgress": 31,
+      "leadSponsoredTotal": 50,
+      "inProgress": 32,
       "completed": 18,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 26,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 31,
+        "심사 중": 32,
         "원안가결": 4,
         "대안반영폐기": 11,
         "수정가결": 2,
@@ -22363,6 +22359,22 @@
         "completionRate": 29.6
       },
       "recentBills": [
+        {
+          "billId": "PRC_F06A695187CB42F98D42B61FEA3296",
+          "title": "군용항공기 운용 등에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "더불어민주당": 10
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F06A695187CB42F98D42B61FEA3296&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_601B978AB1824539BBDCD4AC2051AC",
           "title": "병역법 일부개정법률안",
@@ -22525,25 +22537,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_0D0369A1271846EDB378651387AAD0&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_EB425027096844B0B99AF0FE3A60EF",
-          "title": "군인보수법 일부개정법률안",
-          "proposalDate": "2026-10-28",
-          "ageDays": 55,
-          "status": "대안반영폐기",
-          "statusCategory": "incorporated",
-          "completed": true,
-          "committee": "국방위원회",
-          "coSponsorCount": 11,
-          "coSponsorParties": {
-            "더불어민주당": 8,
-            "무소속": 1,
-            "국민의힘": 1,
-            "개혁신당": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_EB425027096844B0B99AF0FE3A60EF&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -23034,7 +23027,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "과학기술정보방송통신위원회",
           "coSponsorCount": 11,
           "coSponsorParties": {
             "국민의힘": 11
@@ -25244,7 +25237,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "재정경제기획위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "더불어민주당": 9
@@ -33648,8 +33641,20 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 101,
+    "billsProposed": 103,
     "recentBills": [
+      {
+        "billId": "PRC_A454A64B0AB84ED4A0384D0DD491AC",
+        "title": "양봉산업의 육성 및 지원에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_24615182A0B84EB49460DD82AAD9E5",
+        "title": "항만법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_46FAAFCC49C74A9D9A1A313D0F1712",
         "title": "소나무재선충병 방제특별법 일부개정법률안",
@@ -33696,18 +33701,6 @@
         "billId": "PRC_C424A8CC5A2B4A1FA86F8EA2DD72FE",
         "title": "산림보호법 일부개정법률안",
         "proposalDate": "2026-10-30",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_87021D4418674B1D8012760E47172D",
-        "title": "전파법 일부개정법률안",
-        "proposalDate": "2026-10-30",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_628B7D00EE6144969337823E49067F",
-        "title": "국제항해선박 및 항만시설의 보안에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-10-29",
         "billStatus": ""
       }
     ],
@@ -33892,15 +33885,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 101,
-      "inProgress": 77,
+      "leadSponsoredTotal": 103,
+      "inProgress": 79,
       "completed": 24,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 10,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 77,
+        "심사 중": 79,
         "대안반영폐기": 17,
         "원안가결": 2,
         "수정가결": 4,
@@ -33912,6 +33905,38 @@
         "completionRate": 28.2
       },
       "recentBills": [
+        {
+          "billId": "PRC_A454A64B0AB84ED4A0384D0DD491AC",
+          "title": "양봉산업의 육성 및 지원에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "국민의힘": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A454A64B0AB84ED4A0384D0DD491AC&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_24615182A0B84EB49460DD82AAD9E5",
+          "title": "항만법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "국민의힘": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_24615182A0B84EB49460DD82AAD9E5&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_46FAAFCC49C74A9D9A1A313D0F1712",
           "title": "소나무재선충병 방제특별법 일부개정법률안",
@@ -34039,38 +34064,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C424A8CC5A2B4A1FA86F8EA2DD72FE&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_87021D4418674B1D8012760E47172D",
-          "title": "전파법 일부개정법률안",
-          "proposalDate": "2026-10-30",
-          "ageDays": 53,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "과학기술정보방송통신위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "국민의힘": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_87021D4418674B1D8012760E47172D&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_628B7D00EE6144969337823E49067F",
-          "title": "국제항해선박 및 항만시설의 보안에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-10-29",
-          "ageDays": 54,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "농림축산식품해양수산위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "국민의힘": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_628B7D00EE6144969337823E49067F&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -35832,7 +35825,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "과학기술정보방송통신위원회",
           "coSponsorCount": 10,
           "coSponsorParties": {
             "국민의힘": 10
@@ -39909,8 +39902,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 89,
+    "billsProposed": 90,
     "recentBills": [
+      {
+        "billId": "PRC_K2L6J0J9I1G6H1O8P2O2O4M1L2M1T8",
+        "title": "저작권법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_X2V6W0E9C1C6B1C8A2A2I2H0H6G2G5",
         "title": "예술인의 지위와 권리의 보장에 관한 법률 일부개정법률안",
@@ -39963,12 +39962,6 @@
         "billId": "PRC_N2I6J0H3H1G3H1F5F0N0O5M6L4L8J8",
         "title": "아동복지법 일부개정법률안",
         "proposalDate": "2026-09-11",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_M2L6J0J8F1F2E1F4D1D0C4K1K0I3J1",
-        "title": "공직자윤리법 일부개정법률안",
-        "proposalDate": "2026-09-10",
         "billStatus": ""
       }
     ],
@@ -40090,15 +40083,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 89,
-      "inProgress": 71,
+      "leadSponsoredTotal": 90,
+      "inProgress": 72,
       "completed": 18,
       "returned": 0,
       "unknown": 0,
-      "crossPartyCount": 88,
+      "crossPartyCount": 89,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 71,
+        "심사 중": 72,
         "대안반영폐기": 14,
         "수정가결": 4
       },
@@ -40108,6 +40101,23 @@
         "completionRate": 22.2
       },
       "recentBills": [
+        {
+          "billId": "PRC_K2L6J0J9I1G6H1O8P2O2O4M1L2M1T8",
+          "title": "저작권법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "조국혁신당": 8,
+            "더불어민주당": 1
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_K2L6J0J9I1G6H1O8P2O2O4M1L2M1T8&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_X2V6W0E9C1C6B1C8A2A2I2H0H6G2G5",
           "title": "예술인의 지위와 권리의 보장에 관한 법률 일부개정법률안",
@@ -40264,24 +40274,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_N2I6J0H3H1G3H1F5F0N0O5M6L4L8J8&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_M2L6J0J8F1F2E1F4D1D0C4K1K0I3J1",
-          "title": "공직자윤리법 일부개정법률안",
-          "proposalDate": "2026-09-10",
-          "ageDays": 103,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "행정안전위원회",
-          "coSponsorCount": 13,
-          "coSponsorParties": {
-            "조국혁신당": 10,
-            "진보당": 1,
-            "더불어민주당": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_M2L6J0J8F1F2E1F4D1D0C4K1K0I3J1&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -40522,8 +40514,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 97,
+    "billsProposed": 98,
     "recentBills": [
+      {
+        "billId": "PRC_A635EC44D57E4502B0C4FF62F3AA0A",
+        "title": "고등교육법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_AB04620DAC974E56BE7FA98050AFF9",
         "title": "건축법 일부개정법률안",
@@ -40577,12 +40575,6 @@
         "title": "아동·청소년의 성보호에 관한 법률 일부개정법률안",
         "proposalDate": "2026-11-20",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_3C11F174028F4CFD89B7F6F57A8FD8",
-        "title": "양육비 이행확보 및 지원에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-11-20",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -40619,15 +40611,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 97,
-      "inProgress": 76,
+      "leadSponsoredTotal": 98,
+      "inProgress": 77,
       "completed": 21,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 14,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 76,
+        "심사 중": 77,
         "대안반영폐기": 19,
         "철회": 1,
         "수정가결": 1
@@ -40638,6 +40630,22 @@
         "completionRate": 30.8
       },
       "recentBills": [
+        {
+          "billId": "PRC_A635EC44D57E4502B0C4FF62F3AA0A",
+          "title": "고등교육법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "국민의힘": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A635EC44D57E4502B0C4FF62F3AA0A&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_AB04620DAC974E56BE7FA98050AFF9",
           "title": "건축법 일부개정법률안",
@@ -40805,25 +40813,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_91024025EF08486AB365FB45D88F5A&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_3C11F174028F4CFD89B7F6F57A8FD8",
-          "title": "양육비 이행확보 및 지원에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-11-20",
-          "ageDays": 32,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "성평등가족위원회",
-          "coSponsorCount": 16,
-          "coSponsorParties": {
-            "국민의힘": 5,
-            "더불어민주당": 9,
-            "진보당": 1,
-            "조국혁신당": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_3C11F174028F4CFD89B7F6F57A8FD8&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -46761,7 +46750,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "보건복지위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "국민의힘": 9
@@ -46777,7 +46766,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "국토교통위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "국민의힘": 9
@@ -53958,8 +53947,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 73,
+    "billsProposed": 74,
     "recentBills": [
+      {
+        "billId": "PRC_147DDC6916244EB2AD26F42CD2A69C",
+        "title": "축산법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_V2D5D1C1C0B5Z1A0H0I3G5H4F6G3E5",
         "title": "동물보호법 일부개정법률안",
@@ -54013,12 +54008,6 @@
         "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
         "proposalDate": "2026-06-25",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_D2B5B1J1K0J4J1H7I4G0O5P5N2K4L8",
-        "title": "농촌융복합산업 육성 및 지원에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-06-17",
-        "billStatus": "대안반영폐기"
       }
     ],
     "partyComparison": {
@@ -54223,15 +54212,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 73,
-      "inProgress": 42,
+      "leadSponsoredTotal": 74,
+      "inProgress": 43,
       "completed": 31,
       "returned": 0,
       "unknown": 0,
-      "crossPartyCount": 32,
+      "crossPartyCount": 33,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 42,
+        "심사 중": 43,
         "대안반영폐기": 25,
         "수정가결": 4,
         "원안가결": 2
@@ -54242,6 +54231,23 @@
         "completionRate": 44.6
       },
       "recentBills": [
+        {
+          "billId": "PRC_147DDC6916244EB2AD26F42CD2A69C",
+          "title": "축산법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 12,
+          "coSponsorParties": {
+            "국민의힘": 5,
+            "더불어민주당": 7
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_147DDC6916244EB2AD26F42CD2A69C&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_V2D5D1C1C0B5Z1A0H0I3G5H4F6G3E5",
           "title": "동물보호법 일부개정법률안",
@@ -54392,22 +54398,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2S6R0Z6A2Z5X1V3E1D3D1C7A7X3V2&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_D2B5B1J1K0J4J1H7I4G0O5P5N2K4L8",
-          "title": "농촌융복합산업 육성 및 지원에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-06-17",
-          "ageDays": 188,
-          "status": "대안반영폐기",
-          "statusCategory": "incorporated",
-          "completed": true,
-          "committee": "농림축산식품해양수산위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D2B5B1J1K0J4J1H7I4G0O5P5N2K4L8&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -55235,8 +55225,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 176,
+    "billsProposed": 177,
     "recentBills": [
+      {
+        "billId": "PRC_297C08889DBA4A1AB0F3E2BF03B740",
+        "title": "세무사법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_92404B8682AA448C91FE3E01162648",
         "title": "소득세법 일부개정법률안",
@@ -55290,12 +55286,6 @@
         "title": "조세특례제한법 일부개정법률안",
         "proposalDate": "2026-10-19",
         "billStatus": "철회"
-      },
-      {
-        "billId": "PRC_T2R6S0R9P2P2Y1Y3W1X0V2U0U4C9D6",
-        "title": "자전거 이용 활성화에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-10-13",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -55310,15 +55300,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 176,
-      "inProgress": 126,
+      "leadSponsoredTotal": 177,
+      "inProgress": 127,
       "completed": 50,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 79,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 126,
+        "심사 중": 127,
         "대안반영폐기": 46,
         "철회": 1,
         "원안가결": 1,
@@ -55331,6 +55321,22 @@
         "completionRate": 23.9
       },
       "recentBills": [
+        {
+          "billId": "PRC_297C08889DBA4A1AB0F3E2BF03B740",
+          "title": "세무사법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 11,
+          "coSponsorParties": {
+            "더불어민주당": 11
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_297C08889DBA4A1AB0F3E2BF03B740&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_92404B8682AA448C91FE3E01162648",
           "title": "소득세법 일부개정법률안",
@@ -55476,22 +55482,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C5A2D52E82064D9FA49C88BF06A9BD&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_T2R6S0R9P2P2Y1Y3W1X0V2U0U4C9D6",
-          "title": "자전거 이용 활성화에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-10-13",
-          "ageDays": 70,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "행정안전위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_T2R6S0R9P2P2Y1Y3W1X0V2U0U4C9D6&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -57943,7 +57933,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "법제사법위원회",
           "coSponsorCount": 10,
           "coSponsorParties": {
             "국민의힘": 10
@@ -58584,7 +58574,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "과학기술정보방송통신위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "국민의힘": 9
@@ -59472,8 +59462,20 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 29,
+    "billsProposed": 31,
     "recentBills": [
+      {
+        "billId": "PRC_175D22D090714E2FB178FB551C5C07",
+        "title": "초·중등교육법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_88A3331F68CA406EB504905BBB808C",
+        "title": "사립학교교직원 연금법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_1EA54D8EDC98413FADB278A5D04F5D",
         "title": "지방교육재정교부금법 일부개정법률안",
@@ -59519,18 +59521,6 @@
       {
         "billId": "PRC_S2Q5O1P2L0L4J1K7J5J2H1I7P4O1P9",
         "title": "하도급거래 공정화에 관한 법률 일부개정법률안",
-        "proposalDate": "2025-12-22",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_D2B5C1A2B0W4X1V7U5U1S1T0B1B9A5",
-        "title": "대리점거래의 공정화에 관한 법률 일부개정법률안",
-        "proposalDate": "2025-12-22",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_Z2X5Y1G2E0F4D1D7B5D5Y3Z1X4X1W2",
-        "title": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
         "proposalDate": "2025-12-22",
         "billStatus": ""
       }
@@ -59590,15 +59580,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 29,
-      "inProgress": 25,
+      "leadSponsoredTotal": 31,
+      "inProgress": 27,
       "completed": 4,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 4,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 25,
+        "심사 중": 27,
         "대안반영폐기": 3,
         "철회": 1
       },
@@ -59608,6 +59598,38 @@
         "completionRate": 12
       },
       "recentBills": [
+        {
+          "billId": "PRC_175D22D090714E2FB178FB551C5C07",
+          "title": "초·중등교육법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_175D22D090714E2FB178FB551C5C07&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_88A3331F68CA406EB504905BBB808C",
+          "title": "사립학교교직원 연금법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_88A3331F68CA406EB504905BBB808C&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_1EA54D8EDC98413FADB278A5D04F5D",
           "title": "지방교육재정교부금법 일부개정법률안",
@@ -59735,38 +59757,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_S2Q5O1P2L0L4J1K7J5J2H1I7P4O1P9&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_D2B5C1A2B0W4X1V7U5U1S1T0B1B9A5",
-          "title": "대리점거래의 공정화에 관한 법률 일부개정법률안",
-          "proposalDate": "2025-12-22",
-          "ageDays": 365,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "정무위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D2B5C1A2B0W4X1V7U5U1S1T0B1B9A5&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_Z2X5Y1G2E0F4D1D7B5D5Y3Z1X4X1W2",
-          "title": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
-          "proposalDate": "2025-12-22",
-          "ageDays": 365,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "정무위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_Z2X5Y1G2E0F4D1D7B5D5Y3Z1X4X1W2&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -60194,7 +60184,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "농림축산식품해양수산위원회",
           "coSponsorCount": 20,
           "coSponsorParties": {
             "국민의힘": 20
@@ -61080,8 +61070,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 29,
+    "billsProposed": 30,
     "recentBills": [
+      {
+        "billId": "PRC_F81F8EBC4EDC4C159122BC49589EC3",
+        "title": "계엄법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_2AC1F3E652B743FCACA70780CB3406",
         "title": "국가기술자격법 일부개정법률안",
@@ -61135,12 +61131,6 @@
         "title": "특수임무수행자 보상에 관한 법률 일부개정법률안",
         "proposalDate": "2026-04-01",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_L2L6J0K2I2E6F1D0E1C4C1B4C4J0K2",
-        "title": "국가정보원법 일부개정법률안",
-        "proposalDate": "2026-03-17",
-        "billStatus": "수정가결"
       }
     ],
     "partyComparison": {
@@ -61534,15 +61524,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 29,
-      "inProgress": 19,
+      "leadSponsoredTotal": 30,
+      "inProgress": 20,
       "completed": 10,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 20,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 19,
+        "심사 중": 20,
         "대안반영폐기": 5,
         "수정가결": 4,
         "철회": 1
@@ -61553,6 +61543,22 @@
         "completionRate": 33.3
       },
       "recentBills": [
+        {
+          "billId": "PRC_F81F8EBC4EDC4C159122BC49589EC3",
+          "title": "계엄법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F81F8EBC4EDC4C159122BC49589EC3&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_2AC1F3E652B743FCACA70780CB3406",
           "title": "국가기술자격법 일부개정법률안",
@@ -61704,24 +61710,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2E6F0E2E0C9D1B8J5K8I3I2H5H2G7&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_L2L6J0K2I2E6F1D0E1C4C1B4C4J0K2",
-          "title": "국가정보원법 일부개정법률안",
-          "proposalDate": "2026-03-17",
-          "ageDays": 280,
-          "status": "수정가결",
-          "statusCategory": "passed",
-          "completed": true,
-          "committee": "정보위원회",
-          "coSponsorCount": 11,
-          "coSponsorParties": {
-            "국민의힘": 6,
-            "더불어민주당": 4,
-            "무소속": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_L2L6J0K2I2E6F1D0E1C4C1B4C4J0K2&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -63066,8 +63054,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 154,
+    "billsProposed": 155,
     "recentBills": [
+      {
+        "billId": "PRC_5BEF733E256149F094D64109FBE4E2",
+        "title": "자본시장과 금융투자업에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_192740C437F64D918164309AB7281F",
         "title": "저작권법 일부개정법률안",
@@ -63120,12 +63114,6 @@
         "billId": "PRC_13DA98A026634612926925B7FF2516",
         "title": "개인정보 보호법 일부개정법률안",
         "proposalDate": "2026-11-10",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_6D2D7D34175A4DEFAB4E018E9027B3",
-        "title": "자살예방 및 생명존중문화 조성을 위한 법률 일부개정법률안",
-        "proposalDate": "2026-11-05",
         "billStatus": ""
       }
     ],
@@ -63373,15 +63361,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 154,
-      "inProgress": 108,
+      "leadSponsoredTotal": 155,
+      "inProgress": 109,
       "completed": 46,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 0,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 108,
+        "심사 중": 109,
         "대안반영폐기": 37,
         "수정가결": 5,
         "원안가결": 2,
@@ -63394,6 +63382,22 @@
         "completionRate": 32.8
       },
       "recentBills": [
+        {
+          "billId": "PRC_5BEF733E256149F094D64109FBE4E2",
+          "title": "자본시장과 금융투자업에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "국민의힘": 10
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5BEF733E256149F094D64109FBE4E2&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_192740C437F64D918164309AB7281F",
           "title": "저작권법 일부개정법률안",
@@ -63537,22 +63541,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_13DA98A026634612926925B7FF2516&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_6D2D7D34175A4DEFAB4E018E9027B3",
-          "title": "자살예방 및 생명존중문화 조성을 위한 법률 일부개정법률안",
-          "proposalDate": "2026-11-05",
-          "ageDays": 47,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "보건복지위원회",
-          "coSponsorCount": 11,
-          "coSponsorParties": {
-            "국민의힘": 11
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_6D2D7D34175A4DEFAB4E018E9027B3&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -70903,8 +70891,26 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 36,
+    "billsProposed": 39,
     "recentBills": [
+      {
+        "billId": "PRC_F7BB0F9B39424CE99BB15490BF1BCF",
+        "title": "군사법원법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_028ADD1392324A418EC300F729D6B8",
+        "title": "형사소송법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_5CD4B1A76C9949EF925F98BD63724A",
+        "title": "진실·화해를 위한 과거사정리 기본법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_3DA899A5A79042019B4570B633D3F6",
         "title": "대일항쟁기 강제동원 피해조사 및 국외강제동원 희생자 등 지원에 관한 특별법 일부개정법률안",
@@ -70946,24 +70952,6 @@
         "title": "공무원범죄에 관한 몰수 특례법 일부개정법률안",
         "proposalDate": "2026-11-02",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_BC41BCAEA1C64683BD5E8EA79B6575",
-        "title": "집합건물의 소유 및 관리에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-11-02",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_DAFD5F622B8743A59B540D3A040E63",
-        "title": "즉결심판에 관한 절차법 일부개정법률안",
-        "proposalDate": "2026-11-02",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_63D0429FCCEA441CB891C3E489E01D",
-        "title": "지역방송발전지원 특별법 일부개정법률안",
-        "proposalDate": "2026-10-14",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -70978,15 +70966,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 36,
-      "inProgress": 30,
+      "leadSponsoredTotal": 39,
+      "inProgress": 33,
       "completed": 6,
       "returned": 0,
       "unknown": 0,
-      "crossPartyCount": 23,
+      "crossPartyCount": 25,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 30,
+        "심사 중": 33,
         "수정가결": 1,
         "원안가결": 1,
         "대안반영폐기": 4
@@ -70997,6 +70985,56 @@
         "completionRate": 21.1
       },
       "recentBills": [
+        {
+          "billId": "PRC_F7BB0F9B39424CE99BB15490BF1BCF",
+          "title": "군사법원법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 8,
+            "조국혁신당": 1
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F7BB0F9B39424CE99BB15490BF1BCF&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_028ADD1392324A418EC300F729D6B8",
+          "title": "형사소송법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 8,
+            "조국혁신당": 1
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_028ADD1392324A418EC300F729D6B8&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_5CD4B1A76C9949EF925F98BD63724A",
+          "title": "진실·화해를 위한 과거사정리 기본법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 12,
+          "coSponsorParties": {
+            "더불어민주당": 12
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5CD4B1A76C9949EF925F98BD63724A&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_3DA899A5A79042019B4570B633D3F6",
           "title": "대일항쟁기 강제동원 피해조사 및 국외강제동원 희생자 등 지원에 관한 특별법 일부개정법률안",
@@ -71114,58 +71152,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_490A14FACC0D4547A962BB98F30F57&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_BC41BCAEA1C64683BD5E8EA79B6575",
-          "title": "집합건물의 소유 및 관리에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-11-02",
-          "ageDays": 50,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "법제사법위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "더불어민주당": 8,
-            "조국혁신당": 1,
-            "진보당": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_BC41BCAEA1C64683BD5E8EA79B6575&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_DAFD5F622B8743A59B540D3A040E63",
-          "title": "즉결심판에 관한 절차법 일부개정법률안",
-          "proposalDate": "2026-11-02",
-          "ageDays": 50,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "법제사법위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "더불어민주당": 8,
-            "조국혁신당": 1,
-            "진보당": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_DAFD5F622B8743A59B540D3A040E63&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_63D0429FCCEA441CB891C3E489E01D",
-          "title": "지역방송발전지원 특별법 일부개정법률안",
-          "proposalDate": "2026-10-14",
-          "ageDays": 69,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "과학기술정보방송통신위원회",
-          "coSponsorCount": 15,
-          "coSponsorParties": {
-            "더불어민주당": 15
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_63D0429FCCEA441CB891C3E489E01D&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -72612,7 +72598,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "국회운영위원회",
           "coSponsorCount": 11,
           "coSponsorParties": {
             "국민의힘": 11
@@ -79366,8 +79352,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 145,
+    "billsProposed": 146,
     "recentBills": [
+      {
+        "billId": "PRC_32C2A490975B40A18665200FBA5FA4",
+        "title": "국가인프라기본법안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_9EBB87A4CBA34FBF9C36F06B09DABB",
         "title": "녹색건축물 조성 지원법 일부개정법률안",
@@ -79421,12 +79413,6 @@
         "title": "이산화탄소 제거의 촉진 및 관리에 관한 법률안",
         "proposalDate": "2026-11-25",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_559DFF9C723247069376E32EBB969F",
-        "title": "국유재산특례제한법 일부개정법률안",
-        "proposalDate": "2026-11-20",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -79463,15 +79449,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 145,
-      "inProgress": 104,
+      "leadSponsoredTotal": 146,
+      "inProgress": 105,
       "completed": 41,
       "returned": 0,
       "unknown": 0,
-      "crossPartyCount": 91,
+      "crossPartyCount": 92,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 104,
+        "심사 중": 105,
         "대안반영폐기": 38,
         "수정가결": 2,
         "철회": 1
@@ -79482,6 +79468,24 @@
         "completionRate": 33.3
       },
       "recentBills": [
+        {
+          "billId": "PRC_32C2A490975B40A18665200FBA5FA4",
+          "title": "국가인프라기본법안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 33,
+          "coSponsorParties": {
+            "국민의힘": 11,
+            "더불어민주당": 21,
+            "개혁신당": 1
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_32C2A490975B40A18665200FBA5FA4&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_9EBB87A4CBA34FBF9C36F06B09DABB",
           "title": "녹색건축물 조성 지원법 일부개정법률안",
@@ -79627,22 +79631,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E85DD3B3E02A4171A7C2A52E3559F6&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_559DFF9C723247069376E32EBB969F",
-          "title": "국유재산특례제한법 일부개정법률안",
-          "proposalDate": "2026-11-20",
-          "ageDays": 32,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "재정경제기획위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_559DFF9C723247069376E32EBB969F&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -83868,8 +83856,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 64,
+    "billsProposed": 65,
     "recentBills": [
+      {
+        "billId": "PRC_4E5ABED39FBD4BD7A3BA7705ACA46B",
+        "title": "돌봄노동자 권리보장 및 지위향상에 관한 법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_95D9CBB0FF9842E1A3465CF4833B93",
         "title": "산업안전보건법 일부개정법률안",
@@ -83921,12 +83915,6 @@
       {
         "billId": "PRC_EAC08C0C7188442EB336ED69184152",
         "title": "임금채권보장법 일부개정법률안",
-        "proposalDate": "2026-11-30",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_DF62590990594E3D9E613E73966238",
-        "title": "근로복지기본법 일부개정법률안",
         "proposalDate": "2026-11-30",
         "billStatus": ""
       }
@@ -84007,15 +83995,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 64,
-      "inProgress": 48,
+      "leadSponsoredTotal": 65,
+      "inProgress": 49,
       "completed": 16,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 48,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 48,
+        "심사 중": 49,
         "대안반영폐기": 15,
         "수정가결": 1
       },
@@ -84025,6 +84013,22 @@
         "completionRate": 35.6
       },
       "recentBills": [
+        {
+          "billId": "PRC_4E5ABED39FBD4BD7A3BA7705ACA46B",
+          "title": "돌봄노동자 권리보장 및 지위향상에 관한 법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 11,
+          "coSponsorParties": {
+            "조국혁신당": 11
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4E5ABED39FBD4BD7A3BA7705ACA46B&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_95D9CBB0FF9842E1A3465CF4833B93",
           "title": "산업안전보건법 일부개정법률안",
@@ -84173,23 +84177,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_EAC08C0C7188442EB336ED69184152&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_DF62590990594E3D9E613E73966238",
-          "title": "근로복지기본법 일부개정법률안",
-          "proposalDate": "2026-11-30",
-          "ageDays": 22,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "기후에너지환경노동위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "조국혁신당": 8,
-            "더불어민주당": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_DF62590990594E3D9E613E73966238&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -86669,7 +86656,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "법제사법위원회",
           "coSponsorCount": 10,
           "coSponsorParties": {
             "국민의힘": 10
@@ -86904,7 +86891,7 @@
     "name": "소병훈",
     "party": "더불어민주당",
     "district": "경기 광주시갑",
-    "committee": "보건복지위원회, 지방주도성장을 위한 초광역권전략산업특구 특별위원회",
+    "committee": "보건복지위원회",
     "reelection": "3선",
     "unit": "제22대",
     "homepage": "http://blog.naver.com/sotongsa",
@@ -87061,8 +87048,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 100,
+    "billsProposed": 101,
     "recentBills": [
+      {
+        "billId": "PRC_P2N6O0W9U1V5T1U0S1T5B2Z8Z7Y8Z4",
+        "title": "국민건강보험법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_E6D905721BBA48C491294EC25271AB",
         "title": "한국보건산업진흥원법 일부개정법률안",
@@ -87115,12 +87108,6 @@
         "billId": "PRC_3D4C537687354022AF4AE5C3238F56",
         "title": "노인장기요양보험법 일부개정법률안",
         "proposalDate": "2026-11-13",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_R2Q6Q0O9P1O8O1K4I4J3H0I5G1H1P2",
-        "title": "의료법 일부개정법률안",
-        "proposalDate": "2026-10-16",
         "billStatus": ""
       }
     ],
@@ -87200,15 +87187,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 100,
-      "inProgress": 78,
+      "leadSponsoredTotal": 101,
+      "inProgress": 79,
       "completed": 22,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 64,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 78,
+        "심사 중": 79,
         "대안반영폐기": 14,
         "수정가결": 5,
         "철회": 3
@@ -87219,6 +87206,22 @@
         "completionRate": 29.7
       },
       "recentBills": [
+        {
+          "billId": "PRC_P2N6O0W9U1V5T1U0S1T5B2Z8Z7Y8Z4",
+          "title": "국민건강보험법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_P2N6O0W9U1V5T1U0S1T5B2Z8Z7Y8Z4&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_E6D905721BBA48C491294EC25271AB",
           "title": "한국보건산업진흥원법 일부개정법률안",
@@ -87369,22 +87372,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_3D4C537687354022AF4AE5C3238F56&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_R2Q6Q0O9P1O8O1K4I4J3H0I5G1H1P2",
-          "title": "의료법 일부개정법률안",
-          "proposalDate": "2026-10-16",
-          "ageDays": 67,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "보건복지위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_R2Q6Q0O9P1O8O1K4I4J3H0I5G1H1P2&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -88147,8 +88134,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 47,
+    "billsProposed": 48,
     "recentBills": [
+      {
+        "billId": "PRC_26E423438D3B443284EEEAAE34E065",
+        "title": "형사소송법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_640494B5357541AFA643417DD0BD75",
         "title": "형사소송법 일부개정법률안",
@@ -88202,12 +88195,6 @@
         "title": "민법 일부개정법률안",
         "proposalDate": "2026-11-17",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_B3F22A513B0842C29B4A3B0C794ED5",
-        "title": "치료감호 등에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-11-05",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -88222,15 +88209,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 47,
-      "inProgress": 44,
+      "leadSponsoredTotal": 48,
+      "inProgress": 45,
       "completed": 3,
       "returned": 0,
       "unknown": 0,
-      "crossPartyCount": 47,
+      "crossPartyCount": 48,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 44,
+        "심사 중": 45,
         "대안반영폐기": 2,
         "철회": 1
       },
@@ -88241,6 +88228,26 @@
       },
       "recentBills": [
         {
+          "billId": "PRC_26E423438D3B443284EEEAAE34E065",
+          "title": "형사소송법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "조국혁신당": 2,
+            "더불어민주당": 3,
+            "진보당": 3,
+            "무소속": 1,
+            "기본소득당": 1
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_26E423438D3B443284EEEAAE34E065&ageFrom=22&ageTo=22"
+        },
+        {
           "billId": "PRC_640494B5357541AFA643417DD0BD75",
           "title": "형사소송법 일부개정법률안",
           "proposalDate": "2026-12-21",
@@ -88248,7 +88255,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "법제사법위원회",
           "coSponsorCount": 10,
           "coSponsorParties": {
             "조국혁신당": 2,
@@ -88415,24 +88422,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D4EF4BEC9B914D299E332964619769&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_B3F22A513B0842C29B4A3B0C794ED5",
-          "title": "치료감호 등에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-11-05",
-          "ageDays": 47,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "법제사법위원회",
-          "coSponsorCount": 11,
-          "coSponsorParties": {
-            "더불어민주당": 7,
-            "조국혁신당": 1,
-            "진보당": 3
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B3F22A513B0842C29B4A3B0C794ED5&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -96912,8 +96901,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 68,
+    "billsProposed": 69,
     "recentBills": [
+      {
+        "billId": "PRC_72E327AE96544CF08A0EC657613BC4",
+        "title": "도심항공교통 활용 촉진 및 지원에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_605EED308F084C1FA7679442FDD949",
         "title": "협동연구개발촉진법 일부개정법률안",
@@ -96967,12 +96962,6 @@
         "title": "개발이익 환수에 관한 법률 일부개정법률안",
         "proposalDate": "2026-12-10",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_E66D1059AA9B45D78385AC745077C0",
-        "title": "공공주택 특별법 일부개정법률안",
-        "proposalDate": "2026-11-30",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -97009,15 +96998,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 68,
-      "inProgress": 61,
+      "leadSponsoredTotal": 69,
+      "inProgress": 62,
       "completed": 7,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 24,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 61,
+        "심사 중": 62,
         "철회": 1,
         "대안반영폐기": 6
       },
@@ -97028,6 +97017,22 @@
       },
       "recentBills": [
         {
+          "billId": "PRC_72E327AE96544CF08A0EC657613BC4",
+          "title": "도심항공교통 활용 촉진 및 지원에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 11,
+          "coSponsorParties": {
+            "더불어민주당": 11
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_72E327AE96544CF08A0EC657613BC4&ageFrom=22&ageTo=22"
+        },
+        {
           "billId": "PRC_605EED308F084C1FA7679442FDD949",
           "title": "협동연구개발촉진법 일부개정법률안",
           "proposalDate": "2026-12-21",
@@ -97035,7 +97040,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "과학기술정보방송통신위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "더불어민주당": 9
@@ -97051,7 +97056,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "국토교통위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "더불어민주당": 9
@@ -97171,22 +97176,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D1E164195A1447F0BFE1C84C218755&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_E66D1059AA9B45D78385AC745077C0",
-          "title": "공공주택 특별법 일부개정법률안",
-          "proposalDate": "2026-11-30",
-          "ageDays": 22,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "국토교통위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E66D1059AA9B45D78385AC745077C0&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -97635,7 +97624,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "지방주도성장을 위한 초광역권전략산업특구 특별위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "무소속": 1,
@@ -99002,8 +98991,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 140,
+    "billsProposed": 141,
     "recentBills": [
+      {
+        "billId": "PRC_888BC62685C3412EBD81B000DC83FE",
+        "title": "공공보건의료에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_41901B8188E34B38B2BF9C483D3168",
         "title": "댐건설·관리 및 주변지역지원 등에 관한 법률 일부개정법률안",
@@ -99055,12 +99050,6 @@
       {
         "billId": "PRC_F18244D7A07A4EB09706C9D7AA25DD",
         "title": "스마트농업 육성 및 지원에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-10-26",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_DB529ED34F754627926E5D2DB25947",
-        "title": "귀농어·귀촌 활성화 및 지원에 관한 법률 일부개정법률안",
         "proposalDate": "2026-10-26",
         "billStatus": ""
       }
@@ -99183,15 +99172,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 140,
-      "inProgress": 87,
+      "leadSponsoredTotal": 141,
+      "inProgress": 88,
       "completed": 53,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 12,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 87,
+        "심사 중": 88,
         "대안반영폐기": 45,
         "철회": 1,
         "수정안반영폐기": 7
@@ -99202,6 +99191,22 @@
         "completionRate": 45
       },
       "recentBills": [
+        {
+          "billId": "PRC_888BC62685C3412EBD81B000DC83FE",
+          "title": "공공보건의료에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 14,
+          "coSponsorParties": {
+            "국민의힘": 14
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_888BC62685C3412EBD81B000DC83FE&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_41901B8188E34B38B2BF9C483D3168",
           "title": "댐건설·관리 및 주변지역지원 등에 관한 법률 일부개정법률안",
@@ -99347,22 +99352,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F18244D7A07A4EB09706C9D7AA25DD&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_DB529ED34F754627926E5D2DB25947",
-          "title": "귀농어·귀촌 활성화 및 지원에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-10-26",
-          "ageDays": 57,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "농림축산식품해양수산위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "국민의힘": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_DB529ED34F754627926E5D2DB25947&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -99603,8 +99592,20 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 65,
+    "billsProposed": 67,
     "recentBills": [
+      {
+        "billId": "PRC_D0C2F092A4344695B5BA83AF42CE31",
+        "title": "주택도시기금법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_92AFB68FC6E141CC871DF5327F7EC1",
+        "title": "도로법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_A04C6CA1DA0B4572918584EE591EA2",
         "title": "민간임대주택에 관한 특별법 일부개정법률안",
@@ -99651,18 +99652,6 @@
         "billId": "PRC_U2U6C0B4B1Z3A1Y4Z5V9T3U0S1T1R4",
         "title": "지방자치단체 보조금 관리에 관한 법률 일부개정법률안",
         "proposalDate": "2026-04-22",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_L2K6L0T3S2Q4O1P3L1K8J4H3I4Q8P4",
-        "title": "걷기여행길 기본법안",
-        "proposalDate": "2026-04-13",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_F2F6E0D3B2K4K1J1H3G3H2D8B5A4B7",
-        "title": "주택법 일부개정법률안",
-        "proposalDate": "2026-04-09",
         "billStatus": ""
       }
     ],
@@ -99721,15 +99710,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 65,
-      "inProgress": 45,
+      "leadSponsoredTotal": 67,
+      "inProgress": 47,
       "completed": 20,
       "returned": 0,
       "unknown": 0,
-      "crossPartyCount": 33,
+      "crossPartyCount": 35,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 45,
+        "심사 중": 47,
         "대안반영폐기": 13,
         "수정가결": 3,
         "철회": 3,
@@ -99741,6 +99730,40 @@
         "completionRate": 34.5
       },
       "recentBills": [
+        {
+          "billId": "PRC_D0C2F092A4344695B5BA83AF42CE31",
+          "title": "주택도시기금법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 8,
+            "조국혁신당": 1
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D0C2F092A4344695B5BA83AF42CE31&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_92AFB68FC6E141CC871DF5327F7EC1",
+          "title": "도로법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 11,
+          "coSponsorParties": {
+            "더불어민주당": 10,
+            "조국혁신당": 1
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_92AFB68FC6E141CC871DF5327F7EC1&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_A04C6CA1DA0B4572918584EE591EA2",
           "title": "민간임대주택에 관한 특별법 일부개정법률안",
@@ -99877,39 +99900,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2U6C0B4B1Z3A1Y4Z5V9T3U0S1T1R4&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_L2K6L0T3S2Q4O1P3L1K8J4H3I4Q8P4",
-          "title": "걷기여행길 기본법안",
-          "proposalDate": "2026-04-13",
-          "ageDays": 253,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "문화체육관광위원회",
-          "coSponsorCount": 22,
-          "coSponsorParties": {
-            "더불어민주당": 21,
-            "무소속": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_L2K6L0T3S2Q4O1P3L1K8J4H3I4Q8P4&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_F2F6E0D3B2K4K1J1H3G3H2D8B5A4B7",
-          "title": "주택법 일부개정법률안",
-          "proposalDate": "2026-04-09",
-          "ageDays": 257,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "국토교통위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "더불어민주당": 10
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F2F6E0D3B2K4K1J1H3G3H2D8B5A4B7&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -108834,7 +108824,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "국토교통위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "더불어민주당": 8,
@@ -110452,8 +110442,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 43,
+    "billsProposed": 44,
     "recentBills": [
+      {
+        "billId": "PRC_8F643783FB344D5A8A0579ABA520B8",
+        "title": "석유 및 석유대체연료 사업법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_932EDAFA43734B9AAF790DCFA241C3",
         "title": "석유 및 석유대체연료 사업법 일부개정법률안",
@@ -110507,12 +110503,6 @@
         "title": "특수임무유공자 예우 및 단체설립에 관한 법률 일부개정법률안",
         "proposalDate": "2026-04-20",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_W2W6V0D4D0B9C1B4B4Z6V2W0U7V2T9",
-        "title": "조세특례제한법 일부개정법률안",
-        "proposalDate": "2026-04-13",
-        "billStatus": "대안반영폐기"
       }
     ],
     "partyComparison": {
@@ -110675,15 +110665,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 43,
-      "inProgress": 31,
+      "leadSponsoredTotal": 44,
+      "inProgress": 32,
       "completed": 12,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 1,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 31,
+        "심사 중": 32,
         "대안반영폐기": 11,
         "수정가결": 1
       },
@@ -110693,6 +110683,22 @@
         "completionRate": 25.6
       },
       "recentBills": [
+        {
+          "billId": "PRC_8F643783FB344D5A8A0579ABA520B8",
+          "title": "석유 및 석유대체연료 사업법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "국민의힘": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_8F643783FB344D5A8A0579ABA520B8&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_932EDAFA43734B9AAF790DCFA241C3",
           "title": "석유 및 석유대체연료 사업법 일부개정법률안",
@@ -110837,22 +110843,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2W6R0T4A1B6Z1A0Y5Y5X4F6F0D4D8&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_W2W6V0D4D0B9C1B4B4Z6V2W0U7V2T9",
-          "title": "조세특례제한법 일부개정법률안",
-          "proposalDate": "2026-04-13",
-          "ageDays": 253,
-          "status": "대안반영폐기",
-          "statusCategory": "incorporated",
-          "completed": true,
-          "committee": "재정경제기획위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "국민의힘": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W2W6V0D4D0B9C1B4B4Z6V2W0U7V2T9&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -115096,8 +115086,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 55,
+    "billsProposed": 56,
     "recentBills": [
+      {
+        "billId": "PRC_A309B0B5B9EF4B5D8B6C8FAFE93389",
+        "title": "자연유산의 보존 및 활용에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_94E2A16A86BE4693BAD879CEEC3892",
         "title": "남북관계 발전에 관한 법률 일부개정법률안",
@@ -115150,12 +115146,6 @@
         "billId": "PRC_A2Y6Z0Y5W1W5S1S7R2S9Q1Q5P9X1X5",
         "title": "정부기관 및 공공법인 등의 광고시행에 관한 법률 일부개정법률안",
         "proposalDate": "2026-05-28",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_H2F6E0E4C2E9Z1A6Y2X2X2V9W4E7E0",
-        "title": "학교체육 진흥법 일부개정법률안",
-        "proposalDate": "2026-05-07",
         "billStatus": ""
       }
     ],
@@ -115256,15 +115246,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 55,
-      "inProgress": 38,
+      "leadSponsoredTotal": 56,
+      "inProgress": 39,
       "completed": 17,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 32,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 38,
+        "심사 중": 39,
         "대안반영폐기": 9,
         "수정가결": 5,
         "철회": 1,
@@ -115276,6 +115266,22 @@
         "completionRate": 33.3
       },
       "recentBills": [
+        {
+          "billId": "PRC_A309B0B5B9EF4B5D8B6C8FAFE93389",
+          "title": "자연유산의 보존 및 활용에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "더불어민주당": 10
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A309B0B5B9EF4B5D8B6C8FAFE93389&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_94E2A16A86BE4693BAD879CEEC3892",
           "title": "남북관계 발전에 관한 법률 일부개정법률안",
@@ -115425,23 +115431,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A2Y6Z0Y5W1W5S1S7R2S9Q1Q5P9X1X5&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_H2F6E0E4C2E9Z1A6Y2X2X2V9W4E7E0",
-          "title": "학교체육 진흥법 일부개정법률안",
-          "proposalDate": "2026-05-07",
-          "ageDays": 229,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "교육위원회",
-          "coSponsorCount": 11,
-          "coSponsorParties": {
-            "더불어민주당": 9,
-            "조국혁신당": 2
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_H2F6E0E4C2E9Z1A6Y2X2X2V9W4E7E0&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -120323,8 +120312,20 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 250,
+    "billsProposed": 252,
     "recentBills": [
+      {
+        "billId": "PRC_85DBC519F7DB4C8AAD11FFC69C5281",
+        "title": "청년고용촉진 특별법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_D531326C2DF54562B94F09789E9CA3",
+        "title": "의료법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_CCDFFA1A54B34018BC70C117029AEF",
         "title": "자연재해대책법 일부개정법률안",
@@ -120371,18 +120372,6 @@
         "billId": "PRC_2049A5F324774383BF070C5027DBCA",
         "title": "성폭력범죄의 처벌 등에 관한 특례법 일부개정법률안",
         "proposalDate": "2026-10-29",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_7AF6D39114974F29A0E6AAAD0B62DD",
-        "title": "여성폭력방지기본법 일부개정법률안",
-        "proposalDate": "2026-10-14",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_0FFEB40AA6254AC0A056CD8F141DDC",
-        "title": "양성평등기본법 일부개정법률안",
-        "proposalDate": "2026-10-14",
         "billStatus": ""
       }
     ],
@@ -120546,15 +120535,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 250,
-      "inProgress": 156,
+      "leadSponsoredTotal": 252,
+      "inProgress": 158,
       "completed": 94,
       "returned": 0,
       "unknown": 0,
-      "crossPartyCount": 155,
+      "crossPartyCount": 157,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 156,
+        "심사 중": 158,
         "대안반영폐기": 77,
         "원안가결": 6,
         "수정가결": 11
@@ -120565,6 +120554,43 @@
         "completionRate": 38.6
       },
       "recentBills": [
+        {
+          "billId": "PRC_85DBC519F7DB4C8AAD11FFC69C5281",
+          "title": "청년고용촉진 특별법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "더불어민주당": 7,
+            "무소속": 1,
+            "진보당": 1,
+            "조국혁신당": 1
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_85DBC519F7DB4C8AAD11FFC69C5281&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_D531326C2DF54562B94F09789E9CA3",
+          "title": "의료법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "더불어민주당": 8,
+            "무소속": 1,
+            "진보당": 1
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D531326C2DF54562B94F09789E9CA3&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_CCDFFA1A54B34018BC70C117029AEF",
           "title": "자연재해대책법 일부개정법률안",
@@ -120703,38 +120729,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2049A5F324774383BF070C5027DBCA&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_7AF6D39114974F29A0E6AAAD0B62DD",
-          "title": "여성폭력방지기본법 일부개정법률안",
-          "proposalDate": "2026-10-14",
-          "ageDays": 69,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "성평등가족위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_7AF6D39114974F29A0E6AAAD0B62DD&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_0FFEB40AA6254AC0A056CD8F141DDC",
-          "title": "양성평등기본법 일부개정법률안",
-          "proposalDate": "2026-10-14",
-          "ageDays": 69,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "성평등가족위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_0FFEB40AA6254AC0A056CD8F141DDC&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -120975,8 +120969,26 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 47,
+    "billsProposed": 50,
     "recentBills": [
+      {
+        "billId": "PRC_927CFC1B0DFC4699B1094B9A6738FD",
+        "title": "대외무역법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_8BAA448D4357411F92A9379BBB6217",
+        "title": "농수산물의 원산지 표시 등에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_CA1F0D3C489145FEB11BB1306AF30E",
+        "title": "곤충산업의 육성 및 지원에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_D60DFB27FF81449F914E5E818AD543",
         "title": "국제항해선박 및 항만시설의 보안에 관한 법률 일부개정법률안",
@@ -121017,24 +121029,6 @@
         "billId": "PRC_U2U6T0B3A2Y6Z1Y7O3N7L4K5L9T7R4",
         "title": "군사기지 및 군사시설 보호법 일부개정법률안",
         "proposalDate": "2026-04-08",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_Y2Z6X0F3G1E1E1D5E0C9C0K7L3J7H0",
-        "title": "항공·철도 사고조사에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-03-30",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_M2N6V0U3S2R4Z1A4Z5X4W5X6F2D4C3",
-        "title": "대규모유통업에서의 거래 공정화에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-03-25",
-        "billStatus": "대안반영폐기"
-      },
-      {
-        "billId": "PRC_G2E5F1M1N0L3J1K0J4J2R5R9Q4O5P8",
-        "title": "항만법 일부개정법률안",
-        "proposalDate": "2026-03-18",
         "billStatus": ""
       }
     ],
@@ -121135,15 +121129,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 47,
-      "inProgress": 19,
+      "leadSponsoredTotal": 50,
+      "inProgress": 22,
       "completed": 28,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 4,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 19,
+        "심사 중": 22,
         "대안반영폐기": 23,
         "수정가결": 4,
         "원안가결": 1
@@ -121155,6 +121149,54 @@
       },
       "recentBills": [
         {
+          "billId": "PRC_927CFC1B0DFC4699B1094B9A6738FD",
+          "title": "대외무역법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "국민의힘": 10
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_927CFC1B0DFC4699B1094B9A6738FD&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_8BAA448D4357411F92A9379BBB6217",
+          "title": "농수산물의 원산지 표시 등에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "국민의힘": 10
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_8BAA448D4357411F92A9379BBB6217&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_CA1F0D3C489145FEB11BB1306AF30E",
+          "title": "곤충산업의 육성 및 지원에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 11,
+          "coSponsorParties": {
+            "국민의힘": 11
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_CA1F0D3C489145FEB11BB1306AF30E&ageFrom=22&ageTo=22"
+        },
+        {
           "billId": "PRC_D60DFB27FF81449F914E5E818AD543",
           "title": "국제항해선박 및 항만시설의 보안에 관한 법률 일부개정법률안",
           "proposalDate": "2026-12-21",
@@ -121162,7 +121204,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "농림축산식품해양수산위원회",
           "coSponsorCount": 13,
           "coSponsorParties": {
             "국민의힘": 13
@@ -121265,54 +121307,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2U6T0B3A2Y6Z1Y7O3N7L4K5L9T7R4&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_Y2Z6X0F3G1E1E1D5E0C9C0K7L3J7H0",
-          "title": "항공·철도 사고조사에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-03-30",
-          "ageDays": 267,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "정무위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "국민의힘": 10
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_Y2Z6X0F3G1E1E1D5E0C9C0K7L3J7H0&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_M2N6V0U3S2R4Z1A4Z5X4W5X6F2D4C3",
-          "title": "대규모유통업에서의 거래 공정화에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-03-25",
-          "ageDays": 272,
-          "status": "대안반영폐기",
-          "statusCategory": "incorporated",
-          "completed": true,
-          "committee": "정무위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "국민의힘": 10
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_M2N6V0U3S2R4Z1A4Z5X4W5X6F2D4C3&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_G2E5F1M1N0L3J1K0J4J2R5R9Q4O5P8",
-          "title": "항만법 일부개정법률안",
-          "proposalDate": "2026-03-18",
-          "ageDays": 279,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "농림축산식품해양수산위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "국민의힘": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_G2E5F1M1N0L3J1K0J4J2R5R9Q4O5P8&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -124216,7 +124210,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "보건복지위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "국민의힘": 9
@@ -132897,8 +132891,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 119,
+    "billsProposed": 120,
     "recentBills": [
+      {
+        "billId": "PRC_CCEF67C1D760428E8A86A52B7242F2",
+        "title": "상속세 및 증여세법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_6A624609BFE54465A57CA9F5C63900",
         "title": "대기환경보전법 일부개정법률안",
@@ -132952,12 +132952,6 @@
         "title": "부담금관리 기본법 일부개정법률안",
         "proposalDate": "2026-11-06",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_EFEAB1FE117C4C17ADA556E1993173",
-        "title": "식물방역법 일부개정법률안",
-        "proposalDate": "2026-11-06",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -132972,15 +132966,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 119,
-      "inProgress": 101,
+      "leadSponsoredTotal": 120,
+      "inProgress": 102,
       "completed": 18,
       "returned": 0,
       "unknown": 0,
-      "crossPartyCount": 65,
+      "crossPartyCount": 66,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 101,
+        "심사 중": 102,
         "대안반영폐기": 18
       },
       "olderThan180Days": {
@@ -132989,6 +132983,23 @@
         "completionRate": 18
       },
       "recentBills": [
+        {
+          "billId": "PRC_CCEF67C1D760428E8A86A52B7242F2",
+          "title": "상속세 및 증여세법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 8,
+            "조국혁신당": 1
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_CCEF67C1D760428E8A86A52B7242F2&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_6A624609BFE54465A57CA9F5C63900",
           "title": "대기환경보전법 일부개정법률안",
@@ -133140,23 +133151,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_025ACC75B9284CB6968F91EBF6DBC8&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_EFEAB1FE117C4C17ADA556E1993173",
-          "title": "식물방역법 일부개정법률안",
-          "proposalDate": "2026-11-06",
-          "ageDays": 46,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "농림축산식품해양수산위원회",
-          "coSponsorCount": 14,
-          "coSponsorParties": {
-            "더불어민주당": 12,
-            "조국혁신당": 2
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_EFEAB1FE117C4C17ADA556E1993173&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -134499,8 +134493,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 132,
+    "billsProposed": 133,
     "recentBills": [
+      {
+        "billId": "PRC_CAB9F16EF41F4C79B355A6CCB548BC",
+        "title": "자본시장과 금융투자업에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_BB90006E675345208CA3055A1DE065",
         "title": "상법 일부개정법률안",
@@ -134553,12 +134553,6 @@
         "billId": "PRC_B500328137544273B1FB4606D2AC96",
         "title": "전기통신사업법 일부개정법률안",
         "proposalDate": "2026-12-01",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_41EEED926CCA4C5BB5DB11203108FC",
-        "title": "전기통신사업법 일부개정법률안",
-        "proposalDate": "2026-11-16",
         "billStatus": ""
       }
     ],
@@ -134638,15 +134632,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 132,
-      "inProgress": 102,
+      "leadSponsoredTotal": 133,
+      "inProgress": 103,
       "completed": 30,
       "returned": 0,
       "unknown": 0,
-      "crossPartyCount": 59,
+      "crossPartyCount": 60,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 102,
+        "심사 중": 103,
         "수정가결": 2,
         "대안반영폐기": 28
       },
@@ -134657,6 +134651,23 @@
       },
       "recentBills": [
         {
+          "billId": "PRC_CAB9F16EF41F4C79B355A6CCB548BC",
+          "title": "자본시장과 금융투자업에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 8,
+            "국민의힘": 1
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_CAB9F16EF41F4C79B355A6CCB548BC&ageFrom=22&ageTo=22"
+        },
+        {
           "billId": "PRC_BB90006E675345208CA3055A1DE065",
           "title": "상법 일부개정법률안",
           "proposalDate": "2026-12-21",
@@ -134664,7 +134675,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "법제사법위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "더불어민주당": 8,
@@ -134681,7 +134692,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "정무위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "더불어민주당": 8,
@@ -134808,23 +134819,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B500328137544273B1FB4606D2AC96&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_41EEED926CCA4C5BB5DB11203108FC",
-          "title": "전기통신사업법 일부개정법률안",
-          "proposalDate": "2026-11-16",
-          "ageDays": 36,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "과학기술정보방송통신위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 8,
-            "무소속": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_41EEED926CCA4C5BB5DB11203108FC&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -139822,8 +139816,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 51,
+    "billsProposed": 52,
     "recentBills": [
+      {
+        "billId": "PRC_75CB183B0F48462D8A38B53217C2A6",
+        "title": "철도안전법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_28D850CC5A6D4CA39758E0816D461F",
         "title": "공공주택 특별법 일부개정법률안",
@@ -139875,12 +139875,6 @@
       {
         "billId": "PRC_O2M6K0L7J2K9S1S5R3P1Q0O0P5X2X5",
         "title": "건설기술 진흥법 일부개정법률안",
-        "proposalDate": "2026-08-03",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_J2Q6P0Q7O2O9N1O6V1W2U0T6T8R3S7",
-        "title": "아동복지법 일부개정법률안",
         "proposalDate": "2026-08-03",
         "billStatus": ""
       }
@@ -139940,15 +139934,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 51,
-      "inProgress": 35,
+      "leadSponsoredTotal": 52,
+      "inProgress": 36,
       "completed": 16,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 40,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 35,
+        "심사 중": 36,
         "대안반영폐기": 9,
         "수정가결": 7
       },
@@ -139958,6 +139952,22 @@
         "completionRate": 39
       },
       "recentBills": [
+        {
+          "billId": "PRC_75CB183B0F48462D8A38B53217C2A6",
+          "title": "철도안전법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_75CB183B0F48462D8A38B53217C2A6&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_28D850CC5A6D4CA39758E0816D461F",
           "title": "공공주택 특별법 일부개정법률안",
@@ -140109,23 +140119,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2M6K0L7J2K9S1S5R3P1Q0O0P5X2X5&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_J2Q6P0Q7O2O9N1O6V1W2U0T6T8R3S7",
-          "title": "아동복지법 일부개정법률안",
-          "proposalDate": "2026-08-03",
-          "ageDays": 141,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "보건복지위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 8,
-            "무소속": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_J2Q6P0Q7O2O9N1O6V1W2U0T6T8R3S7&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -140366,8 +140359,20 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 82,
+    "billsProposed": 84,
     "recentBills": [
+      {
+        "billId": "PRC_D4D022AFECF441089AD948924DAE11",
+        "title": "유통산업발전법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_EBDD47BF6CEC4F7D8EEC57277326A0",
+        "title": "변리사법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_B0AA6D8E1C294D1C8684243631D12A",
         "title": "부정경쟁방지 및 영업비밀보호에 관한 법률 전부개정법률안",
@@ -140413,18 +140418,6 @@
       {
         "billId": "PRC_B916160F46A747C49D3CC245289301",
         "title": "대·중소기업 상생협력 촉진에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-11-03",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_D1EFEAEAD4A246E0B54E18703E9DA4",
-        "title": "한국광해광업공단법 일부개정법률안",
-        "proposalDate": "2026-11-03",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_E48AA5FD728149A898B5F4B2B172EB",
-        "title": "국가자원안보 특별법 일부개정법률안",
         "proposalDate": "2026-11-03",
         "billStatus": ""
       }
@@ -140484,15 +140477,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 82,
-      "inProgress": 60,
+      "leadSponsoredTotal": 84,
+      "inProgress": 62,
       "completed": 22,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 50,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 60,
+        "심사 중": 62,
         "대안반영폐기": 18,
         "수정가결": 1,
         "원안가결": 2,
@@ -140504,6 +140497,38 @@
         "completionRate": 27
       },
       "recentBills": [
+        {
+          "billId": "PRC_D4D022AFECF441089AD948924DAE11",
+          "title": "유통산업발전법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D4D022AFECF441089AD948924DAE11&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_EBDD47BF6CEC4F7D8EEC57277326A0",
+          "title": "변리사법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_EBDD47BF6CEC4F7D8EEC57277326A0&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_B0AA6D8E1C294D1C8684243631D12A",
           "title": "부정경쟁방지 및 영업비밀보호에 관한 법률 전부개정법률안",
@@ -140639,40 +140664,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B916160F46A747C49D3CC245289301&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_D1EFEAEAD4A246E0B54E18703E9DA4",
-          "title": "한국광해광업공단법 일부개정법률안",
-          "proposalDate": "2026-11-03",
-          "ageDays": 49,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "산업통상자원중소벤처기업위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "더불어민주당": 9,
-            "무소속": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D1EFEAEAD4A246E0B54E18703E9DA4&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_E48AA5FD728149A898B5F4B2B172EB",
-          "title": "국가자원안보 특별법 일부개정법률안",
-          "proposalDate": "2026-11-03",
-          "ageDays": 49,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "산업통상자원중소벤처기업위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "더불어민주당": 9,
-            "무소속": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E48AA5FD728149A898B5F4B2B172EB&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -143033,8 +143024,26 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 66,
+    "billsProposed": 69,
     "recentBills": [
+      {
+        "billId": "PRC_41ED4C1EC3DA4DD5AEF414F6940E2E",
+        "title": "지방공무원법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_B4A1395A68D343D98508239DAFFFEF",
+        "title": "국가공무원법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_2D2270BC03E9443CA6F169DD20C2B2",
+        "title": "공직자의 이해충돌 방지법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_488FD5BB29CF40F4AEA8AA1718FC3E",
         "title": "특수임무유공자 예우 및 단체설립에 관한 법률 일부개정법률안",
@@ -143076,24 +143085,6 @@
         "title": "독점규제 및 공정거래에 관한 법률 일부개정법률안",
         "proposalDate": "2026-11-03",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_EFA89E70ED7C43B59018108F845935",
-        "title": "사회보장기본법 일부개정법률안",
-        "proposalDate": "2026-10-26",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_D2C6C0K9K1J7K1I5I0H2P5P1N0O0M5",
-        "title": "금융위원회의 설치 등에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-09-29",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_T2U6S0R9R1P5Q1Y4Y1X3V3W9U5V2D2",
-        "title": "주택도시기금법 일부개정법률안",
-        "proposalDate": "2026-09-21",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -143130,15 +143121,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 66,
-      "inProgress": 59,
+      "leadSponsoredTotal": 69,
+      "inProgress": 62,
       "completed": 7,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 32,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 59,
+        "심사 중": 62,
         "대안반영폐기": 7
       },
       "olderThan180Days": {
@@ -143147,6 +143138,54 @@
         "completionRate": 13
       },
       "recentBills": [
+        {
+          "billId": "PRC_41ED4C1EC3DA4DD5AEF414F6940E2E",
+          "title": "지방공무원법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 15,
+          "coSponsorParties": {
+            "더불어민주당": 15
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_41ED4C1EC3DA4DD5AEF414F6940E2E&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_B4A1395A68D343D98508239DAFFFEF",
+          "title": "국가공무원법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 15,
+          "coSponsorParties": {
+            "더불어민주당": 15
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B4A1395A68D343D98508239DAFFFEF&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_2D2270BC03E9443CA6F169DD20C2B2",
+          "title": "공직자의 이해충돌 방지법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 15,
+          "coSponsorParties": {
+            "더불어민주당": 15
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2D2270BC03E9443CA6F169DD20C2B2&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_488FD5BB29CF40F4AEA8AA1718FC3E",
           "title": "특수임무유공자 예우 및 단체설립에 관한 법률 일부개정법률안",
@@ -143258,54 +143297,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_28975E3D0EBC4070A0E632E1C00B17&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_EFA89E70ED7C43B59018108F845935",
-          "title": "사회보장기본법 일부개정법률안",
-          "proposalDate": "2026-10-26",
-          "ageDays": 57,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "보건복지위원회",
-          "coSponsorCount": 11,
-          "coSponsorParties": {
-            "더불어민주당": 11
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_EFA89E70ED7C43B59018108F845935&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_D2C6C0K9K1J7K1I5I0H2P5P1N0O0M5",
-          "title": "금융위원회의 설치 등에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-09-29",
-          "ageDays": 84,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "정무위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D2C6C0K9K1J7K1I5I0H2P5P1N0O0M5&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_T2U6S0R9R1P5Q1Y4Y1X3V3W9U5V2D2",
-          "title": "주택도시기금법 일부개정법률안",
-          "proposalDate": "2026-09-21",
-          "ageDays": 92,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "국토교통위원회",
-          "coSponsorCount": 11,
-          "coSponsorParties": {
-            "더불어민주당": 11
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_T2U6S0R9R1P5Q1Y4Y1X3V3W9U5V2D2&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -143546,8 +143537,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 64,
+    "billsProposed": 65,
     "recentBills": [
+      {
+        "billId": "PRC_32C2A490975B40A18665200FBA5FA4",
+        "title": "국가인프라기본법안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_D3F0EDD0F7894084BE1E27B1C812EE",
         "title": "가덕도신공항 건설을 위한 특별법 일부개정법률안",
@@ -143601,12 +143598,6 @@
         "title": "물류시설의 개발 및 운영에 관한 법률 일부개정법률안",
         "proposalDate": "2026-11-10",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_54E9B0FE5E1C40C9821E0BD1424DAC",
-        "title": "물류정책기본법 일부개정법률안",
-        "proposalDate": "2026-11-10",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -143643,15 +143634,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 64,
-      "inProgress": 53,
+      "leadSponsoredTotal": 65,
+      "inProgress": 54,
       "completed": 11,
       "returned": 0,
       "unknown": 0,
-      "crossPartyCount": 3,
+      "crossPartyCount": 4,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 53,
+        "심사 중": 54,
         "대안반영폐기": 11
       },
       "olderThan180Days": {
@@ -143660,6 +143651,24 @@
         "completionRate": 21.7
       },
       "recentBills": [
+        {
+          "billId": "PRC_32C2A490975B40A18665200FBA5FA4",
+          "title": "국가인프라기본법안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 33,
+          "coSponsorParties": {
+            "더불어민주당": 22,
+            "개혁신당": 1,
+            "국민의힘": 10
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_32C2A490975B40A18665200FBA5FA4&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_D3F0EDD0F7894084BE1E27B1C812EE",
           "title": "가덕도신공항 건설을 위한 특별법 일부개정법률안",
@@ -143805,22 +143814,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_3F6853E8CD6248F3863524CC50FE0C&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_54E9B0FE5E1C40C9821E0BD1424DAC",
-          "title": "물류정책기본법 일부개정법률안",
-          "proposalDate": "2026-11-10",
-          "ageDays": 42,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "국토교통위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "국민의힘": 9
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_54E9B0FE5E1C40C9821E0BD1424DAC&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -147587,7 +147580,7 @@
     "name": "정진욱",
     "party": "더불어민주당",
     "district": "전남광주통합특별시 동구남구갑",
-    "committee": "산업통상자원중소벤처기업위원회",
+    "committee": "산업통상자원중소벤처기업위원회, 지방주도성장을 위한 초광역권전략산업특구 특별위원회",
     "reelection": "초선",
     "unit": "제22대",
     "homepage": "https://blog.naver.com/chungchinookofficial",
@@ -151316,7 +151309,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "과학기술정보방송통신위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "국민의힘": 7,
@@ -155294,8 +155287,20 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 118,
+    "billsProposed": 120,
     "recentBills": [
+      {
+        "billId": "PRC_4DF6A6A17C1944EFAA55850FEB22BE",
+        "title": "물류정책기본법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_FBA56E4414CB44DBAE64E9E7C59387",
+        "title": "녹색건축물 조성 지원법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_A173AB6E45864761973D6C20039816",
         "title": "공인중개사법 일부개정법률안",
@@ -155343,18 +155348,6 @@
         "title": "공익신고장려기금법안",
         "proposalDate": "2026-09-01",
         "billStatus": "수정가결"
-      },
-      {
-        "billId": "PRC_G2H6P0O6O2M4N1L5M4U8S2T2R5S6Q4",
-        "title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-09-01",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_W2X6V0W8U2V1C1B7B1A2A0Y0Z4V1V4",
-        "title": "부동산 거래신고 등에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-08-25",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -155369,15 +155362,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 118,
-      "inProgress": 71,
+      "leadSponsoredTotal": 120,
+      "inProgress": 73,
       "completed": 47,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 50,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 71,
+        "심사 중": 73,
         "수정가결": 1,
         "철회": 2,
         "대안반영폐기": 40,
@@ -155390,6 +155383,38 @@
         "completionRate": 44.2
       },
       "recentBills": [
+        {
+          "billId": "PRC_4DF6A6A17C1944EFAA55850FEB22BE",
+          "title": "물류정책기본법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4DF6A6A17C1944EFAA55850FEB22BE&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_FBA56E4414CB44DBAE64E9E7C59387",
+          "title": "녹색건축물 조성 지원법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_FBA56E4414CB44DBAE64E9E7C59387&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_A173AB6E45864761973D6C20039816",
           "title": "공인중개사법 일부개정법률안",
@@ -155520,38 +155545,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2F6D0L8L2K7K1J2J4H4E2E7C9D9B6&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_G2H6P0O6O2M4N1L5M4U8S2T2R5S6Q4",
-          "title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-09-01",
-          "ageDays": 112,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "과학기술정보방송통신위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "더불어민주당": 10
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_G2H6P0O6O2M4N1L5M4U8S2T2R5S6Q4&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_W2X6V0W8U2V1C1B7B1A2A0Y0Z4V1V4",
-          "title": "부동산 거래신고 등에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-08-25",
-          "ageDays": 119,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "국토교통위원회",
-          "coSponsorCount": 16,
-          "coSponsorParties": {
-            "더불어민주당": 15
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W2X6V0W8U2V1C1B7B1A2A0Y0Z4V1V4&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -156455,7 +156448,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "교육위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "국민의힘": 9
@@ -159348,7 +159341,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "교육위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "더불어민주당": 9
@@ -159364,7 +159357,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "문화체육관광위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "더불어민주당": 9
@@ -159380,7 +159373,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "교육위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "더불어민주당": 9
@@ -164254,7 +164247,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "지방주도성장을 위한 초광역권전략산업특구 특별위원회",
           "coSponsorCount": 18,
           "coSponsorParties": {
             "더불어민주당": 18
@@ -165294,7 +165287,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "보건복지위원회",
           "coSponsorCount": 15,
           "coSponsorParties": {
             "국민의힘": 15
@@ -165310,7 +165303,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "보건복지위원회",
           "coSponsorCount": 11,
           "coSponsorParties": {
             "국민의힘": 11
@@ -167283,8 +167276,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 76,
+    "billsProposed": 77,
     "recentBills": [
+      {
+        "billId": "PRC_A9640001723E4865B84ECF5E115B6E",
+        "title": "저작권법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_BA638EA70CAF4532A10D07D3F95BF3",
         "title": "언론중재 및 피해구제 등에 관한 법률 일부개정법률안",
@@ -167338,12 +167337,6 @@
         "title": "국민체육진흥법 일부개정법률안",
         "proposalDate": "2026-10-21",
         "billStatus": ""
-      },
-      {
-        "billId": "PRC_I2G6H0O2Q1O2O1M6N5L0H4I1G2G0F1",
-        "title": "공공기관의 운영에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-10-20",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -167358,15 +167351,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 76,
-      "inProgress": 68,
+      "leadSponsoredTotal": 77,
+      "inProgress": 69,
       "completed": 8,
       "returned": 0,
       "unknown": 0,
-      "crossPartyCount": 76,
+      "crossPartyCount": 77,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 68,
+        "심사 중": 69,
         "철회": 1,
         "대안반영폐기": 7
       },
@@ -167376,6 +167369,24 @@
         "completionRate": 11.3
       },
       "recentBills": [
+        {
+          "billId": "PRC_A9640001723E4865B84ECF5E115B6E",
+          "title": "저작권법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "더불어민주당": 8,
+            "진보당": 1,
+            "무소속": 1
+          },
+          "hasOtherParty": true,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A9640001723E4865B84ECF5E115B6E&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_BA638EA70CAF4532A10D07D3F95BF3",
           "title": "언론중재 및 피해구제 등에 관한 법률 일부개정법률안",
@@ -167536,25 +167547,6 @@
           },
           "hasOtherParty": true,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_J2V6U0R7Z0V1W1S8R3P4O3W0X8W3V2&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_I2G6H0O2Q1O2O1M6N5L0H4I1G2G0F1",
-          "title": "공공기관의 운영에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-10-20",
-          "ageDays": 63,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "재정경제기획위원회",
-          "coSponsorCount": 11,
-          "coSponsorParties": {
-            "더불어민주당": 4,
-            "진보당": 4,
-            "조국혁신당": 1,
-            "무소속": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_I2G6H0O2Q1O2O1M6N5L0H4I1G2G0F1&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -168341,8 +168333,20 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 27,
+    "billsProposed": 29,
     "recentBills": [
+      {
+        "billId": "PRC_407AB116A4574EB5A27C36D83F86DB",
+        "title": "군인연금법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_08A10CEFBE474DF18AC4A34F76D6AC",
+        "title": "군인사법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_DF9F986D8CDC409586CF6777F2782B",
         "title": "국군사관학교 설치 및 운영에 관한 법률안",
@@ -168390,18 +168394,6 @@
         "title": "방위사업법 일부개정법률안",
         "proposalDate": "2026-02-12",
         "billStatus": "대안반영폐기"
-      },
-      {
-        "billId": "PRC_Y2G5G1F1D2E4C1D0L3L5K5K6I4H1H6",
-        "title": "군인연금법 일부개정법률안",
-        "proposalDate": "2025-12-18",
-        "billStatus": "대안반영폐기"
-      },
-      {
-        "billId": "PRC_X2Y5W0A9B2Z9A1Y8Z0U9V1T2S7S0Q1",
-        "title": "군사기지 및 군사시설 보호법 일부개정법률안",
-        "proposalDate": "2025-10-20",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -169173,15 +169165,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 27,
-      "inProgress": 18,
+      "leadSponsoredTotal": 29,
+      "inProgress": 20,
       "completed": 9,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 3,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 18,
+        "심사 중": 20,
         "대안반영폐기": 6,
         "수정가결": 2,
         "원안가결": 1
@@ -169192,6 +169184,38 @@
         "completionRate": 33.3
       },
       "recentBills": [
+        {
+          "billId": "PRC_407AB116A4574EB5A27C36D83F86DB",
+          "title": "군인연금법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "국민의힘": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_407AB116A4574EB5A27C36D83F86DB&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_08A10CEFBE474DF18AC4A34F76D6AC",
+          "title": "군인사법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "국민의힘": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_08A10CEFBE474DF18AC4A34F76D6AC&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_DF9F986D8CDC409586CF6777F2782B",
           "title": "국군사관학교 설치 및 운영에 관한 법률안",
@@ -169321,38 +169345,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D2D6B0D1B0B2Z1A0I0I2H5F8G6E7E1&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_Y2G5G1F1D2E4C1D0L3L5K5K6I4H1H6",
-          "title": "군인연금법 일부개정법률안",
-          "proposalDate": "2025-12-18",
-          "ageDays": 369,
-          "status": "대안반영폐기",
-          "statusCategory": "incorporated",
-          "completed": true,
-          "committee": "국방위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "국민의힘": 10
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_Y2G5G1F1D2E4C1D0L3L5K5K6I4H1H6&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_X2Y5W0A9B2Z9A1Y8Z0U9V1T2S7S0Q1",
-          "title": "군사기지 및 군사시설 보호법 일부개정법률안",
-          "proposalDate": "2025-10-20",
-          "ageDays": 428,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "국방위원회",
-          "coSponsorCount": 12,
-          "coSponsorParties": {
-            "국민의힘": 12
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2Y5W0A9B2Z9A1Y8Z0U9V1T2S7S0Q1&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -170918,66 +170910,66 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 174,
+    "billsProposed": 195,
     "recentBills": [
       {
-        "billId": "PRC_M2L6L0T9T2S3Q0R7P4P3Y1Y7W1X9V7",
-        "title": "민법 일부개정법률안",
-        "proposalDate": "2026-12-09",
+        "billId": "PRC_848D179198AB4D9FB86C324E1ABF6D",
+        "title": "공인노무사법 일부개정법률안",
+        "proposalDate": "2026-12-22",
         "billStatus": ""
       },
       {
-        "billId": "PRC_4C5912F0ED6F46C6A47E52A3022E09",
-        "title": "고등교육법 일부개정법률안",
-        "proposalDate": "2026-11-18",
-        "billStatus": "대안반영폐기"
-      },
-      {
-        "billId": "PRC_28C5662B6BFC4229A3F4DAAFBA1562",
-        "title": "인공지능 데이터센터 산업 진흥에 관한 특별법 일부개정법률안",
-        "proposalDate": "2026-10-30",
+        "billId": "PRC_4927D6B733C34C5F8AC01D3BC047E6",
+        "title": "행정사법 일부개정법률안",
+        "proposalDate": "2026-12-22",
         "billStatus": ""
       },
       {
-        "billId": "PRC_CEBC1B984C1D4665B67880ED3BBB5D",
-        "title": "분산에너지 활성화 특별법 일부개정법률안",
-        "proposalDate": "2026-10-30",
+        "billId": "PRC_1015D5C3B41543A198BFD2A3050875",
+        "title": "공인회계사법 일부개정법률안",
+        "proposalDate": "2026-12-22",
         "billStatus": ""
       },
       {
-        "billId": "PRC_ECE07F5DB5F343059B4AAA475885AE",
-        "title": "교육환경 보호에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-10-30",
+        "billId": "PRC_B6513796F523467B9863EC468E64AF",
+        "title": "국가기술자격법 일부개정법률안",
+        "proposalDate": "2026-12-22",
         "billStatus": ""
       },
       {
-        "billId": "PRC_7157A0C3241A49BCA906D08A853A01",
-        "title": "건축법 일부개정법률안",
-        "proposalDate": "2026-10-30",
+        "billId": "PRC_4B7BC5DDE6DD45C48383AE19A2E442",
+        "title": "경비업법 일부개정법률안",
+        "proposalDate": "2026-12-22",
         "billStatus": ""
       },
       {
-        "billId": "PRC_AA22E0102B4B47FA98B8FB7EE74413",
-        "title": "국토의 계획 및 이용에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-10-30",
+        "billId": "PRC_9D5F784F69B641B1B8181E2A242635",
+        "title": "간호법 일부개정법률안",
+        "proposalDate": "2026-12-22",
         "billStatus": ""
       },
       {
-        "billId": "PRC_928AAF980047449FA44C4E51D2788A",
-        "title": "지방교육재정교부금법 일부개정법률안",
-        "proposalDate": "2026-10-02",
+        "billId": "PRC_719D234D4DE14E03B2A8DD19E7A799",
+        "title": "농어업재해보험법 일부개정법률안",
+        "proposalDate": "2026-12-22",
         "billStatus": ""
       },
       {
-        "billId": "PRC_X2V6W0E7C2D4C1C4A4I8J1H4I9G5F9",
-        "title": "지방자치단체를 당사자로 하는 계약에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-08-07",
+        "billId": "PRC_1F6F7F14A52645BFB301D34B1CFE33",
+        "title": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
         "billStatus": ""
       },
       {
-        "billId": "PRC_D2B6C0K7K2J4H1I4G4G6P4P1N9M9M4",
-        "title": "지방공기업법 일부개정법률안",
-        "proposalDate": "2026-08-07",
+        "billId": "PRC_6FD138D1AAE74D6CAB848799B80C40",
+        "title": "수의사법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
+      {
+        "billId": "PRC_F5B59705674449D7B5FDCC4D89B12E",
+        "title": "선원법 일부개정법률안",
+        "proposalDate": "2026-12-22",
         "billStatus": ""
       }
     ],
@@ -171099,15 +171091,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 174,
-      "inProgress": 118,
+      "leadSponsoredTotal": 195,
+      "inProgress": 139,
       "completed": 56,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 87,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 118,
+        "심사 중": 139,
         "대안반영폐기": 51,
         "수정가결": 3,
         "철회": 2
@@ -171119,165 +171111,164 @@
       },
       "recentBills": [
         {
-          "billId": "PRC_M2L6L0T9T2S3Q0R7P4P3Y1Y7W1X9V7",
-          "title": "민법 일부개정법률안",
-          "proposalDate": "2026-12-09",
-          "ageDays": 13,
+          "billId": "PRC_848D179198AB4D9FB86C324E1ABF6D",
+          "title": "공인노무사법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "법제사법위원회",
-          "coSponsorCount": 9,
-          "coSponsorParties": {
-            "더불어민주당": 8,
-            "국민의힘": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_M2L6L0T9T2S3Q0R7P4P3Y1Y7W1X9V7&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_4C5912F0ED6F46C6A47E52A3022E09",
-          "title": "고등교육법 일부개정법률안",
-          "proposalDate": "2026-11-18",
-          "ageDays": 34,
-          "status": "대안반영폐기",
-          "statusCategory": "incorporated",
-          "completed": true,
-          "committee": "교육위원회",
-          "coSponsorCount": 18,
-          "coSponsorParties": {
-            "더불어민주당": 18
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4C5912F0ED6F46C6A47E52A3022E09&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_28C5662B6BFC4229A3F4DAAFBA1562",
-          "title": "인공지능 데이터센터 산업 진흥에 관한 특별법 일부개정법률안",
-          "proposalDate": "2026-10-30",
-          "ageDays": 53,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "과학기술정보방송통신위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "더불어민주당": 10
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_28C5662B6BFC4229A3F4DAAFBA1562&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_CEBC1B984C1D4665B67880ED3BBB5D",
-          "title": "분산에너지 활성화 특별법 일부개정법률안",
-          "proposalDate": "2026-10-30",
-          "ageDays": 53,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "기후에너지환경노동위원회",
+          "committee": "",
           "coSponsorCount": 11,
           "coSponsorParties": {
             "더불어민주당": 11
           },
           "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_CEBC1B984C1D4665B67880ED3BBB5D&ageFrom=22&ageTo=22"
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_848D179198AB4D9FB86C324E1ABF6D&ageFrom=22&ageTo=22"
         },
         {
-          "billId": "PRC_ECE07F5DB5F343059B4AAA475885AE",
-          "title": "교육환경 보호에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-10-30",
-          "ageDays": 53,
+          "billId": "PRC_4927D6B733C34C5F8AC01D3BC047E6",
+          "title": "행정사법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "교육위원회",
-          "coSponsorCount": 9,
+          "committee": "",
+          "coSponsorCount": 10,
           "coSponsorParties": {
-            "더불어민주당": 9
+            "더불어민주당": 10
           },
           "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_ECE07F5DB5F343059B4AAA475885AE&ageFrom=22&ageTo=22"
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4927D6B733C34C5F8AC01D3BC047E6&ageFrom=22&ageTo=22"
         },
         {
-          "billId": "PRC_7157A0C3241A49BCA906D08A853A01",
-          "title": "건축법 일부개정법률안",
-          "proposalDate": "2026-10-30",
-          "ageDays": 53,
+          "billId": "PRC_1015D5C3B41543A198BFD2A3050875",
+          "title": "공인회계사법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "국토교통위원회",
-          "coSponsorCount": 9,
+          "committee": "",
+          "coSponsorCount": 10,
           "coSponsorParties": {
-            "더불어민주당": 9
+            "더불어민주당": 10
           },
           "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_7157A0C3241A49BCA906D08A853A01&ageFrom=22&ageTo=22"
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_1015D5C3B41543A198BFD2A3050875&ageFrom=22&ageTo=22"
         },
         {
-          "billId": "PRC_AA22E0102B4B47FA98B8FB7EE74413",
-          "title": "국토의 계획 및 이용에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-10-30",
-          "ageDays": 53,
+          "billId": "PRC_B6513796F523467B9863EC468E64AF",
+          "title": "국가기술자격법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "국토교통위원회",
-          "coSponsorCount": 9,
+          "committee": "",
+          "coSponsorCount": 11,
           "coSponsorParties": {
-            "더불어민주당": 9
+            "더불어민주당": 11
           },
           "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_AA22E0102B4B47FA98B8FB7EE74413&ageFrom=22&ageTo=22"
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B6513796F523467B9863EC468E64AF&ageFrom=22&ageTo=22"
         },
         {
-          "billId": "PRC_928AAF980047449FA44C4E51D2788A",
-          "title": "지방교육재정교부금법 일부개정법률안",
-          "proposalDate": "2026-10-02",
-          "ageDays": 81,
+          "billId": "PRC_4B7BC5DDE6DD45C48383AE19A2E442",
+          "title": "경비업법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "교육위원회",
-          "coSponsorCount": 9,
+          "committee": "",
+          "coSponsorCount": 10,
           "coSponsorParties": {
-            "더불어민주당": 9
+            "더불어민주당": 10
           },
           "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_928AAF980047449FA44C4E51D2788A&ageFrom=22&ageTo=22"
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4B7BC5DDE6DD45C48383AE19A2E442&ageFrom=22&ageTo=22"
         },
         {
-          "billId": "PRC_X2V6W0E7C2D4C1C4A4I8J1H4I9G5F9",
-          "title": "지방자치단체를 당사자로 하는 계약에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-08-07",
-          "ageDays": 137,
+          "billId": "PRC_9D5F784F69B641B1B8181E2A242635",
+          "title": "간호법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "행정안전위원회",
-          "coSponsorCount": 9,
+          "committee": "",
+          "coSponsorCount": 10,
           "coSponsorParties": {
-            "더불어민주당": 9
+            "더불어민주당": 10
           },
           "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2V6W0E7C2D4C1C4A4I8J1H4I9G5F9&ageFrom=22&ageTo=22"
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_9D5F784F69B641B1B8181E2A242635&ageFrom=22&ageTo=22"
         },
         {
-          "billId": "PRC_D2B6C0K7K2J4H1I4G4G6P4P1N9M9M4",
-          "title": "지방공기업법 일부개정법률안",
-          "proposalDate": "2026-08-07",
-          "ageDays": 137,
+          "billId": "PRC_719D234D4DE14E03B2A8DD19E7A799",
+          "title": "농어업재해보험법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "행정안전위원회",
-          "coSponsorCount": 9,
+          "committee": "",
+          "coSponsorCount": 10,
           "coSponsorParties": {
-            "더불어민주당": 9
+            "더불어민주당": 10
           },
           "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D2B6C0K7K2J4H1I4G4G6P4P1N9M9M4&ageFrom=22&ageTo=22"
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_719D234D4DE14E03B2A8DD19E7A799&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_1F6F7F14A52645BFB301D34B1CFE33",
+          "title": "가맹사업거래의 공정화에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "더불어민주당": 10
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_1F6F7F14A52645BFB301D34B1CFE33&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_6FD138D1AAE74D6CAB848799B80C40",
+          "title": "수의사법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "더불어민주당": 10
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_6FD138D1AAE74D6CAB848799B80C40&ageFrom=22&ageTo=22"
+        },
+        {
+          "billId": "PRC_F5B59705674449D7B5FDCC4D89B12E",
+          "title": "선원법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "더불어민주당": 10
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F5B59705674449D7B5FDCC4D89B12E&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -172534,7 +172525,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "보건복지위원회",
           "coSponsorCount": 10,
           "coSponsorParties": {
             "국민의힘": 10
@@ -172550,7 +172541,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "보건복지위원회",
           "coSponsorCount": 11,
           "coSponsorParties": {
             "국민의힘": 11
@@ -173630,7 +173621,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "산업통상자원중소벤처기업위원회",
           "coSponsorCount": 9,
           "coSponsorParties": {
             "더불어민주당": 7,
@@ -173648,7 +173639,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "산업통상자원중소벤처기업위원회",
           "coSponsorCount": 11,
           "coSponsorParties": {
             "더불어민주당": 9,
@@ -173666,7 +173657,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "정무위원회",
           "coSponsorCount": 10,
           "coSponsorParties": {
             "더불어민주당": 8,
@@ -173684,7 +173675,7 @@
           "status": "심사 중",
           "statusCategory": "in_progress",
           "completed": false,
-          "committee": "",
+          "committee": "산업통상자원중소벤처기업위원회",
           "coSponsorCount": 10,
           "coSponsorParties": {
             "더불어민주당": 8,
@@ -174033,8 +174024,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 106,
+    "billsProposed": 107,
     "recentBills": [
+      {
+        "billId": "PRC_9760C573EAAF4F1F9FD7E4072D0707",
+        "title": "방송법 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_D6AB34D016164EED943DBCD1FB052A",
         "title": "강원특별자치도 설치 및 미래산업글로벌도시 조성을 위한 특별법 일부개정법률안",
@@ -174087,12 +174084,6 @@
         "billId": "PRC_T2U6T0O9P0N8N1M4N4L5L0U0S4S6Q8",
         "title": "인공지능 및 데이터 기반 행정 활성화에 관한 법률 일부개정법률안",
         "proposalDate": "2026-11-02",
-        "billStatus": ""
-      },
-      {
-        "billId": "PRC_AA24DB5DE7C34410AA73C93816A437",
-        "title": "평화경제특별구역의 지정 및 운영에 관한 법률 일부개정법률안",
-        "proposalDate": "2026-10-29",
         "billStatus": ""
       }
     ],
@@ -174151,15 +174142,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 106,
-      "inProgress": 85,
+      "leadSponsoredTotal": 107,
+      "inProgress": 86,
       "completed": 21,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 32,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 85,
+        "심사 중": 86,
         "대안반영폐기": 19,
         "수정가결": 2
       },
@@ -174169,6 +174160,22 @@
         "completionRate": 22.7
       },
       "recentBills": [
+        {
+          "billId": "PRC_9760C573EAAF4F1F9FD7E4072D0707",
+          "title": "방송법 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 10,
+          "coSponsorParties": {
+            "더불어민주당": 10
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_9760C573EAAF4F1F9FD7E4072D0707&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_D6AB34D016164EED943DBCD1FB052A",
           "title": "강원특별자치도 설치 및 미래산업글로벌도시 조성을 위한 특별법 일부개정법률안",
@@ -174313,22 +174320,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_T2U6T0O9P0N8N1M4N4L5L0U0S4S6Q8&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_AA24DB5DE7C34410AA73C93816A437",
-          "title": "평화경제특별구역의 지정 및 운영에 관한 법률 일부개정법률안",
-          "proposalDate": "2026-10-29",
-          "ageDays": 54,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "외교통일위원회",
-          "coSponsorCount": 11,
-          "coSponsorParties": {
-            "더불어민주당": 11
-          },
-          "hasOtherParty": false,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_AA24DB5DE7C34410AA73C93816A437&ageFrom=22&ageTo=22"
         }
       ]
     },
@@ -176734,8 +176725,14 @@
         "choice": "불참"
       }
     ],
-    "billsProposed": 86,
+    "billsProposed": 87,
     "recentBills": [
+      {
+        "billId": "PRC_A370BDF84EC245E8A8661DF3B43134",
+        "title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안",
+        "proposalDate": "2026-12-22",
+        "billStatus": ""
+      },
       {
         "billId": "PRC_350502113DB84DEA9D11C1F157C2EF",
         "title": "지방세기본법 일부개정법률안",
@@ -176789,12 +176786,6 @@
         "title": "조세특례제한법 일부개정법률안",
         "proposalDate": "2026-07-07",
         "billStatus": "대안반영폐기"
-      },
-      {
-        "billId": "PRC_E2E6C0B7B0J1K1I5J1H1F4G8O8P0N8",
-        "title": "조세특례제한법 일부개정법률안",
-        "proposalDate": "2026-07-02",
-        "billStatus": ""
       }
     ],
     "partyComparison": {
@@ -176999,15 +176990,15 @@
     "billLifecycle": {
       "asOfDate": "2026-12-22",
       "matureAfterDays": 180,
-      "leadSponsoredTotal": 86,
-      "inProgress": 49,
+      "leadSponsoredTotal": 87,
+      "inProgress": 50,
       "completed": 37,
       "returned": 0,
       "unknown": 0,
       "crossPartyCount": 13,
       "partyBasis": "current_party",
       "statusCounts": {
-        "심사 중": 49,
+        "심사 중": 50,
         "대안반영폐기": 36,
         "수정가결": 1
       },
@@ -177017,6 +177008,22 @@
         "completionRate": 46.1
       },
       "recentBills": [
+        {
+          "billId": "PRC_A370BDF84EC245E8A8661DF3B43134",
+          "title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안",
+          "proposalDate": "2026-12-22",
+          "ageDays": 0,
+          "status": "심사 중",
+          "statusCategory": "in_progress",
+          "completed": false,
+          "committee": "",
+          "coSponsorCount": 9,
+          "coSponsorParties": {
+            "더불어민주당": 9
+          },
+          "hasOtherParty": false,
+          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A370BDF84EC245E8A8661DF3B43134&ageFrom=22&ageTo=22"
+        },
         {
           "billId": "PRC_350502113DB84DEA9D11C1F157C2EF",
           "title": "지방세기본법 일부개정법률안",
@@ -177160,24 +177167,6 @@
           },
           "hasOtherParty": false,
           "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_J2K5F0E7F1D6D1C6C4K3L5J8K0I7I1&ageFrom=22&ageTo=22"
-        },
-        {
-          "billId": "PRC_E2E6C0B7B0J1K1I5J1H1F4G8O8P0N8",
-          "title": "조세특례제한법 일부개정법률안",
-          "proposalDate": "2026-07-02",
-          "ageDays": 173,
-          "status": "심사 중",
-          "statusCategory": "in_progress",
-          "completed": false,
-          "committee": "재정경제기획위원회",
-          "coSponsorCount": 10,
-          "coSponsorParties": {
-            "국민의힘": 8,
-            "개혁신당": 1,
-            "더불어민주당": 1
-          },
-          "hasOtherParty": true,
-          "detailLink": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2E6C0B7B0J1K1I5J1H1F4G8O8P0N8&ageFrom=22&ageTo=22"
         }
       ]
     },
